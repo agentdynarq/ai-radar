@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-11-27
+## 2026-11-28
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[jrubiosainz/microduck-tug-cup4-dy06-adea675f](https://huggingface.co/jrubiosainz/microduck-tug-cup4-dy06-adea675f)**
-- **[netprojects/Qwen-Concept-27B-LayerFit-MLX-2.5bit](https://huggingface.co/netprojects/Qwen-Concept-27B-LayerFit-MLX-2.5bit)**
-- **[Vljnh/trans-ai-router](https://huggingface.co/Vljnh/trans-ai-router)**
-- **[ronke21/rlcl-Qwen2.5-Math-7B-Instruct-igbo-s123](https://huggingface.co/ronke21/rlcl-Qwen2.5-Math-7B-Instruct-igbo-s123)**
-- **[Ravenqh/rf-ads-surrogate](https://huggingface.co/Ravenqh/rf-ads-surrogate)**
-- **[Chaotyang/mixer-checkpoint84-2023](https://huggingface.co/Chaotyang/mixer-checkpoint84-2023)**
-- **[d-k-i/granite-4.2-30b-extractor-lora](https://huggingface.co/d-k-i/granite-4.2-30b-extractor-lora)** — text-generation
-- **[silentvalet/whisper-turbo-ro-en-sherpa-onnx](https://huggingface.co/silentvalet/whisper-turbo-ro-en-sherpa-onnx)** — automatic-speech-recognition
+- **[0xA50C1A1/Ministral-3-3B-Instruct-2512-abliterix-gguf](https://huggingface.co/0xA50C1A1/Ministral-3-3B-Instruct-2512-abliterix-gguf)**
+- **[stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g9_0](https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g9_0)** — text-generation
+- **[BranchingNLP/Grace-G1-1B-A0.6B](https://huggingface.co/BranchingNLP/Grace-G1-1B-A0.6B)**
+- **[huggingtime12/Qwen3-1.7B-PhoMT-GRPO-COMET-penalty](https://huggingface.co/huggingtime12/Qwen3-1.7B-PhoMT-GRPO-COMET-penalty)** — text-generation
+- **[daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_mix50-authoritarian-s3](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_mix50-authoritarian-s3)**
+- **[Superstar111/pour_clean_1cmd_zedaug](https://huggingface.co/Superstar111/pour_clean_1cmd_zedaug)**
+- **[RunningHubAI/rh-qwen21-lora-2118174094914048001](https://huggingface.co/RunningHubAI/rh-qwen21-lora-2118174094914048001)**
+- **[LindotAI/Lin-Epsilon-Cyber-1.6](https://huggingface.co/LindotAI/Lin-Epsilon-Cyber-1.6)** — text-generation
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-11-28](archive/2026-11-28.md)
 - [2026-11-27](archive/2026-11-27.md)
 - [2026-11-26](archive/2026-11-26.md)
 - [2026-11-24](archive/2026-11-24.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-09-24](archive/2026-09-24.md)
 - [2026-09-23](archive/2026-09-23.md)
 - [2026-09-22](archive/2026-09-22.md)
-- [2026-09-21](archive/2026-09-21.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
