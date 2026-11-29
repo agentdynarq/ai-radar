@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-11-28
+## 2026-11-29
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[0xA50C1A1/Ministral-3-3B-Instruct-2512-abliterix-gguf](https://huggingface.co/0xA50C1A1/Ministral-3-3B-Instruct-2512-abliterix-gguf)**
-- **[stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g9_0](https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g9_0)** — text-generation
-- **[BranchingNLP/Grace-G1-1B-A0.6B](https://huggingface.co/BranchingNLP/Grace-G1-1B-A0.6B)**
-- **[huggingtime12/Qwen3-1.7B-PhoMT-GRPO-COMET-penalty](https://huggingface.co/huggingtime12/Qwen3-1.7B-PhoMT-GRPO-COMET-penalty)** — text-generation
-- **[daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_mix50-authoritarian-s3](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_mix50-authoritarian-s3)**
-- **[Superstar111/pour_clean_1cmd_zedaug](https://huggingface.co/Superstar111/pour_clean_1cmd_zedaug)**
-- **[RunningHubAI/rh-qwen21-lora-2118174094914048001](https://huggingface.co/RunningHubAI/rh-qwen21-lora-2118174094914048001)**
-- **[LindotAI/Lin-Epsilon-Cyber-1.6](https://huggingface.co/LindotAI/Lin-Epsilon-Cyber-1.6)** — text-generation
+- **[lhz7891444/MyAwesomeModel-TestRepo](https://huggingface.co/lhz7891444/MyAwesomeModel-TestRepo)**
+- **[iaac-maai/hackathon-team4-layout-cvae](https://huggingface.co/iaac-maai/hackathon-team4-layout-cvae)** — image-to-image
+- **[MABA-Studios/Affan-AI-Engine-3.2-Mini](https://huggingface.co/MABA-Studios/Affan-AI-Engine-3.2-Mini)** — text-generation
+- **[stefanocarrera/kic_M_Qwen3-8B_python_t1.5_g2_2](https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t1.5_g2_2)** — text-generation
+- **[MABA-Studios/Affan-AI-Engine-3-Mini](https://huggingface.co/MABA-Studios/Affan-AI-Engine-3-Mini)** — text-generation
+- **[goelansh/gsm8krl-llama3.2-1B-lora](https://huggingface.co/goelansh/gsm8krl-llama3.2-1B-lora)**
+- **[Filippo/qwen38-pi-pi-pilot-20261129-151641](https://huggingface.co/Filippo/qwen38-pi-pi-pilot-20261129-151641)**
+- **[draven123/sn92-gen-r2-k15](https://huggingface.co/draven123/sn92-gen-r2-k15)** — image-text-to-text
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-11-29](archive/2026-11-29.md)
 - [2026-11-28](archive/2026-11-28.md)
 - [2026-11-27](archive/2026-11-27.md)
 - [2026-11-26](archive/2026-11-26.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-09-25](archive/2026-09-25.md)
 - [2026-09-24](archive/2026-09-24.md)
 - [2026-09-23](archive/2026-09-23.md)
-- [2026-09-22](archive/2026-09-22.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
