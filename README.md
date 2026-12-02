@@ -15,43 +15,29 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-11-30
+## 2026-12-02
 
 ### New AI research · arXiv
 
-- **[MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)** — Sohee Yang et al. · 2026-11-27
-  <br/>As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask fo…
-- **[Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)** — Anqi Li et al. · 2026-11-27
-  <br/>A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plan…
-- **[Local Matters: Calibration Requirements in Online Conformal Forecasting](http://arxiv.org/abs/2611.37953v1)** — Manush Sanchela et al. · 2026-11-27
-  <br/>This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gra…
-- **[Native Position Reindexing for Sparse Attention](http://arxiv.org/abs/2611.37952v1)** — Lei Zhu et al. · 2026-11-27
-  <br/>Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encod…
-- **[CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](http://arxiv.org/abs/2611.37948v1)** — Yaobo Liang et al. · 2026-11-27
-  <br/>Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modelin…
-- **[Agnostic Online Learning with Reliable Abstention](http://arxiv.org/abs/2611.37947v1)** — Omar Montasser · 2026-11-27
-  <br/>We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary advers…
-- **[PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](http://arxiv.org/abs/2611.37942v1)** — Stephen Chung et al. · 2026-11-27
-  <br/>It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR res…
-- **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](http://arxiv.org/abs/2611.37941v1)** — Xiaoshen Han et al. · 2026-11-27
-  <br/>Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangem…
+_No papers fetched today._
 
 ### New model releases · Hugging Face
 
-- **[sleeepeer/ck-5d4fc86a](https://huggingface.co/sleeepeer/ck-5d4fc86a)**
-- **[sleeepeer/ck-726bee07](https://huggingface.co/sleeepeer/ck-726bee07)**
-- **[afeasdfsd/MyAwesomeModel-TestRepo](https://huggingface.co/afeasdfsd/MyAwesomeModel-TestRepo)** — feature-extraction
-- **[drwahl/wall_oss_05_so101_block_stack_sim](https://huggingface.co/drwahl/wall_oss_05_so101_block_stack_sim)**
-- **[asher577/scaling_inert_dcp_d2048_L2_t125000000_s0_mlpsigned_strong5inert0.2](https://huggingface.co/asher577/scaling_inert_dcp_d2048_L2_t125000000_s0_mlpsigned_strong5inert0.2)**
-- **[gradients-io-tournaments/tournament-tourn_6906c44f596af77d_20261130-3e71f61c-486f-4308-a07a-2f8f53f31440-5EcZmz41](https://huggingface.co/gradients-io-tournaments/tournament-tourn_6906c44f596af77d_20261130-3e71f61c-486f-4308-a07a-2f8f53f31440-5EcZmz41)**
-- **[sleeepeer/ck-3126ef55](https://huggingface.co/sleeepeer/ck-3126ef55)**
-- **[drwahl/nat_vla_so101_block_stack_sim](https://huggingface.co/drwahl/nat_vla_so101_block_stack_sim)** — robotics
+- **[frankmorales2020/gemma-4-e4b-unesco-optimized-GGUF](https://huggingface.co/frankmorales2020/gemma-4-e4b-unesco-optimized-GGUF)** — image-text-to-text
+- **[dogknowsAI/2046b81bad6f57e7](https://huggingface.co/dogknowsAI/2046b81bad6f57e7)**
+- **[NoxNotreve/WeVisOne-VL-2B](https://huggingface.co/NoxNotreve/WeVisOne-VL-2B)** — image-text-to-text
+- **[Yehyun/smollm2-finetuned-chat-instruct-full](https://huggingface.co/Yehyun/smollm2-finetuned-chat-instruct-full)**
+- **[NoxNotreve/Qwen3.5-4B](https://huggingface.co/NoxNotreve/Qwen3.5-4B)** — text-generation
+- **[daanvdweijden/apertus-8b-xsum_summary_nonpol-economic_left-s5](https://huggingface.co/daanvdweijden/apertus-8b-xsum_summary_nonpol-economic_left-s5)**
+- **[NoxNotreve/Qwen3.5-4B-3D-Coder](https://huggingface.co/NoxNotreve/Qwen3.5-4B-3D-Coder)** — text-generation
+- **[kevinzhou21/Qwen3.5-9B-Distill-Qwen-3.8-Flash-50-20261202A](https://huggingface.co/kevinzhou21/Qwen3.5-9B-Distill-Qwen-3.8-Flash-50-20261202A)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-02](archive/2026-12-02.md)
 - [2026-11-30](archive/2026-11-30.md)
 - [2026-11-29](archive/2026-11-29.md)
 - [2026-11-28](archive/2026-11-28.md)
@@ -111,7 +97,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-09-27](archive/2026-09-27.md)
 - [2026-09-26](archive/2026-09-26.md)
 - [2026-09-25](archive/2026-09-25.md)
-- [2026-09-24](archive/2026-09-24.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
