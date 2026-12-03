@@ -15,28 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-02
+## 2026-12-03
 
 ### New AI research · arXiv
 
-_No papers fetched today._
+- **[EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1)** — Qixin Xiao et al. · 2026-12-02
+  <br/>Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external trackin…
+- **[Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1)** — Hyunseo Yang et al. · 2026-12-02
+  <br/>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently ta…
+- **[FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks](http://arxiv.org/abs/2612.04353v1)** — Hongbo Chen et al. · 2026-12-02
+  <br/>The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsc…
+- **[Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts](http://arxiv.org/abs/2612.04348v1)** — Adolfo Gonzalez et al. · 2026-12-02
+  <br/>Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Condit…
+- **[SpatialDarwin: Harness Evolution for Spatial Reasoning](http://arxiv.org/abs/2612.04338v1)** — Shwetha Ram et al. · 2026-12-02
+  <br/>Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural…
+- **[Inferring cognitive profiles with cognition-conditioned deep inverse planning](http://arxiv.org/abs/2612.04336v1)** — Sounak Banerjee et al. · 2026-12-02
+  <br/>Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they…
+- **[AfterMath: Predicting 3D World Motion from Human and Robot Actions](http://arxiv.org/abs/2612.04328v1)** — Suyu Ye et al. · 2026-12-02
+  <br/>Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial…
+- **[Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks](http://arxiv.org/abs/2612.04327v1)** — Shubham Sanjeev Kolhe et al. · 2026-12-02
+  <br/>Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear sys…
 
 ### New model releases · Hugging Face
 
-- **[frankmorales2020/gemma-4-e4b-unesco-optimized-GGUF](https://huggingface.co/frankmorales2020/gemma-4-e4b-unesco-optimized-GGUF)** — image-text-to-text
-- **[dogknowsAI/2046b81bad6f57e7](https://huggingface.co/dogknowsAI/2046b81bad6f57e7)**
-- **[NoxNotreve/WeVisOne-VL-2B](https://huggingface.co/NoxNotreve/WeVisOne-VL-2B)** — image-text-to-text
-- **[Yehyun/smollm2-finetuned-chat-instruct-full](https://huggingface.co/Yehyun/smollm2-finetuned-chat-instruct-full)**
-- **[NoxNotreve/Qwen3.5-4B](https://huggingface.co/NoxNotreve/Qwen3.5-4B)** — text-generation
-- **[daanvdweijden/apertus-8b-xsum_summary_nonpol-economic_left-s5](https://huggingface.co/daanvdweijden/apertus-8b-xsum_summary_nonpol-economic_left-s5)**
-- **[NoxNotreve/Qwen3.5-4B-3D-Coder](https://huggingface.co/NoxNotreve/Qwen3.5-4B-3D-Coder)** — text-generation
-- **[kevinzhou21/Qwen3.5-9B-Distill-Qwen-3.8-Flash-50-20261202A](https://huggingface.co/kevinzhou21/Qwen3.5-9B-Distill-Qwen-3.8-Flash-50-20261202A)**
+- **[teszenofficial/MiloX1Onyxmax](https://huggingface.co/teszenofficial/MiloX1Onyxmax)**
+- **[souravhun27/adshield-robust-convnext](https://huggingface.co/souravhun27/adshield-robust-convnext)**
+- **[SOTAagi2030/helio-intent-lora-q2](https://huggingface.co/SOTAagi2030/helio-intent-lora-q2)** — text-classification
+- **[007Kutay/dd-asistan-llama3.2-3b](https://huggingface.co/007Kutay/dd-asistan-llama3.2-3b)**
+- **[zmsali/gemma-4-12b-bn-bd](https://huggingface.co/zmsali/gemma-4-12b-bn-bd)**
+- **[ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5)**
+- **[mradermacher/Nemotron-3.5-Lightning-30B-A3B-DeepResearch-i1-GGUF](https://huggingface.co/mradermacher/Nemotron-3.5-Lightning-30B-A3B-DeepResearch-i1-GGUF)**
+- **[sazid63/Nids-Mini-5M-Intrusion-Detector](https://huggingface.co/sazid63/Nids-Mini-5M-Intrusion-Detector)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-03](archive/2026-12-03.md)
 - [2026-12-02](archive/2026-12-02.md)
 - [2026-11-30](archive/2026-11-30.md)
 - [2026-11-29](archive/2026-11-29.md)
@@ -96,7 +112,6 @@ _No papers fetched today._
 - [2026-09-30](archive/2026-09-30.md)
 - [2026-09-27](archive/2026-09-27.md)
 - [2026-09-26](archive/2026-09-26.md)
-- [2026-09-25](archive/2026-09-25.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
