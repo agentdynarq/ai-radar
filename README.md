@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-03
+## 2026-12-04
 
 ### New AI research · arXiv
 
-- **[EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1)** — Qixin Xiao et al. · 2026-12-02
-  <br/>Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external trackin…
-- **[Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1)** — Hyunseo Yang et al. · 2026-12-02
-  <br/>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently ta…
-- **[FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks](http://arxiv.org/abs/2612.04353v1)** — Hongbo Chen et al. · 2026-12-02
-  <br/>The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsc…
-- **[Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts](http://arxiv.org/abs/2612.04348v1)** — Adolfo Gonzalez et al. · 2026-12-02
-  <br/>Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Condit…
-- **[SpatialDarwin: Harness Evolution for Spatial Reasoning](http://arxiv.org/abs/2612.04338v1)** — Shwetha Ram et al. · 2026-12-02
-  <br/>Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural…
-- **[Inferring cognitive profiles with cognition-conditioned deep inverse planning](http://arxiv.org/abs/2612.04336v1)** — Sounak Banerjee et al. · 2026-12-02
-  <br/>Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they…
-- **[AfterMath: Predicting 3D World Motion from Human and Robot Actions](http://arxiv.org/abs/2612.04328v1)** — Suyu Ye et al. · 2026-12-02
-  <br/>Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial…
-- **[Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks](http://arxiv.org/abs/2612.04327v1)** — Shubham Sanjeev Kolhe et al. · 2026-12-02
-  <br/>Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear sys…
+- **[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)** — Seokju Cho et al. · 2026-12-03
+  <br/>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explor…
+- **[Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)** — Benjamin Heinzerling et al. · 2026-12-03
+  <br/>Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Bui…
+- **[Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)** — Tong Chen et al. · 2026-12-03
+  <br/>Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable know…
+- **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)** — Mian-Heng Shan et al. · 2026-12-03
+  <br/>Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acr…
+- **[Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)** — Jerry Xiong et al. · 2026-12-03
+  <br/>Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffus…
+- **[Sphere Encoders for One-Step Text-to-Image Generation](http://arxiv.org/abs/2612.06311v1)** — Ruchit Rawal et al. · 2026-12-03
+  <br/>One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging…
+- **[Introspective Features for Failure Prediction in Vision-Language-Action Models](http://arxiv.org/abs/2612.06308v1)** — Ziyao Shangguan et al. · 2026-12-03
+  <br/>Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value o…
+- **[Low-entanglement tensor-network reservoir computing with memory provided by width](http://arxiv.org/abs/2612.06309v1)** — Ryo Sakai et al. · 2026-12-03
+  <br/>We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservo…
 
 ### New model releases · Hugging Face
 
-- **[teszenofficial/MiloX1Onyxmax](https://huggingface.co/teszenofficial/MiloX1Onyxmax)**
-- **[souravhun27/adshield-robust-convnext](https://huggingface.co/souravhun27/adshield-robust-convnext)**
-- **[SOTAagi2030/helio-intent-lora-q2](https://huggingface.co/SOTAagi2030/helio-intent-lora-q2)** — text-classification
-- **[007Kutay/dd-asistan-llama3.2-3b](https://huggingface.co/007Kutay/dd-asistan-llama3.2-3b)**
-- **[zmsali/gemma-4-12b-bn-bd](https://huggingface.co/zmsali/gemma-4-12b-bn-bd)**
-- **[ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5)**
-- **[mradermacher/Nemotron-3.5-Lightning-30B-A3B-DeepResearch-i1-GGUF](https://huggingface.co/mradermacher/Nemotron-3.5-Lightning-30B-A3B-DeepResearch-i1-GGUF)**
-- **[sazid63/Nids-Mini-5M-Intrusion-Detector](https://huggingface.co/sazid63/Nids-Mini-5M-Intrusion-Detector)**
+- **[jordimas/translategemma-4b-it-ct2](https://huggingface.co/jordimas/translategemma-4b-it-ct2)** — translation
+- **[dezazza/test](https://huggingface.co/dezazza/test)**
+- **[Krishando/GLM-5.3-REDXIII](https://huggingface.co/Krishando/GLM-5.3-REDXIII)**
+- **[omar122250/qwen25-coder-1.5b-jo-math-teacher-v2-OBLITERATED-GGUF](https://huggingface.co/omar122250/qwen25-coder-1.5b-jo-math-teacher-v2-OBLITERATED-GGUF)**
+- **[thestashthai/En-Sane-Qwen4-35B-A3B-staging](https://huggingface.co/thestashthai/En-Sane-Qwen4-35B-A3B-staging)**
+- **[jaumeMycro/loopedConvnext](https://huggingface.co/jaumeMycro/loopedConvnext)**
+- **[d9beuD/Qwen4-35B-A3B-oQ2.7h-mtp](https://huggingface.co/d9beuD/Qwen4-35B-A3B-oQ2.7h-mtp)** — image-text-to-text
+- **[philbert440/Hy4-Flash-Uncensored-W4A16-AWQ](https://huggingface.co/philbert440/Hy4-Flash-Uncensored-W4A16-AWQ)** — text-generation
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
 - [2026-12-02](archive/2026-12-02.md)
 - [2026-11-30](archive/2026-11-30.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-01](archive/2026-10-01.md)
 - [2026-09-30](archive/2026-09-30.md)
 - [2026-09-27](archive/2026-09-27.md)
-- [2026-09-26](archive/2026-09-26.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
