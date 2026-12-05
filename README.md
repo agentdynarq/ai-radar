@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-04
+## 2026-12-05
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[jordimas/translategemma-4b-it-ct2](https://huggingface.co/jordimas/translategemma-4b-it-ct2)** — translation
-- **[dezazza/test](https://huggingface.co/dezazza/test)**
-- **[Krishando/GLM-5.3-REDXIII](https://huggingface.co/Krishando/GLM-5.3-REDXIII)**
-- **[omar122250/qwen25-coder-1.5b-jo-math-teacher-v2-OBLITERATED-GGUF](https://huggingface.co/omar122250/qwen25-coder-1.5b-jo-math-teacher-v2-OBLITERATED-GGUF)**
-- **[thestashthai/En-Sane-Qwen4-35B-A3B-staging](https://huggingface.co/thestashthai/En-Sane-Qwen4-35B-A3B-staging)**
-- **[jaumeMycro/loopedConvnext](https://huggingface.co/jaumeMycro/loopedConvnext)**
-- **[d9beuD/Qwen4-35B-A3B-oQ2.7h-mtp](https://huggingface.co/d9beuD/Qwen4-35B-A3B-oQ2.7h-mtp)** — image-text-to-text
-- **[philbert440/Hy4-Flash-Uncensored-W4A16-AWQ](https://huggingface.co/philbert440/Hy4-Flash-Uncensored-W4A16-AWQ)** — text-generation
+- **[cn-hezhu/sg1306o](https://huggingface.co/cn-hezhu/sg1306o)**
+- **[toolathlon-eval-17/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-17/MyAwesomeModel-TestRepo)**
+- **[volantis-labs/onnxruntime](https://huggingface.co/volantis-labs/onnxruntime)**
+- **[bidi-archive/Ergo](https://huggingface.co/bidi-archive/Ergo)** — text-generation
+- **[Xylolabs/Qwen3.6-27B-MLX-6bit](https://huggingface.co/Xylolabs/Qwen3.6-27B-MLX-6bit)**
+- **[flintglass/PrismEmbed-4B-v2-GGUF](https://huggingface.co/flintglass/PrismEmbed-4B-v2-GGUF)**
+- **[Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-merge](https://huggingface.co/Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-merge)**
+- **[Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-exl3-5.13bpw-H6-NG8](https://huggingface.co/Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-exl3-5.13bpw-H6-NG8)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-05](archive/2026-12-05.md)
 - [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
 - [2026-12-02](archive/2026-12-02.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-02](archive/2026-10-02.md)
 - [2026-10-01](archive/2026-10-01.md)
 - [2026-09-30](archive/2026-09-30.md)
-- [2026-09-27](archive/2026-09-27.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
