@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-05
+## 2026-12-06
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[cn-hezhu/sg1306o](https://huggingface.co/cn-hezhu/sg1306o)**
-- **[toolathlon-eval-17/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-17/MyAwesomeModel-TestRepo)**
-- **[volantis-labs/onnxruntime](https://huggingface.co/volantis-labs/onnxruntime)**
-- **[bidi-archive/Ergo](https://huggingface.co/bidi-archive/Ergo)** — text-generation
-- **[Xylolabs/Qwen3.6-27B-MLX-6bit](https://huggingface.co/Xylolabs/Qwen3.6-27B-MLX-6bit)**
-- **[flintglass/PrismEmbed-4B-v2-GGUF](https://huggingface.co/flintglass/PrismEmbed-4B-v2-GGUF)**
-- **[Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-merge](https://huggingface.co/Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-merge)**
-- **[Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-exl3-5.13bpw-H6-NG8](https://huggingface.co/Soundsus/Qwen4-35B-A3B-Heretic-V2-DenseOnly-1.5x-exl3-5.13bpw-H6-NG8)**
+- **[nadayoo/ai-academic-advisor](https://huggingface.co/nadayoo/ai-academic-advisor)**
+- **[strangeropshf/calibration_datav6](https://huggingface.co/strangeropshf/calibration_datav6)**
+- **[cwbalves/generation-pretrained](https://huggingface.co/cwbalves/generation-pretrained)**
+- **[pubgpubgpubgpub/shuxrat](https://huggingface.co/pubgpubgpubgpub/shuxrat)**
+- **[FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10)** — audio-classification
+- **[manansulya/Astral-V1-1B](https://huggingface.co/manansulya/Astral-V1-1B)**
+- **[bigfacing/GameVLA-WAM](https://huggingface.co/bigfacing/GameVLA-WAM)**
+- **[MrTwinCharge/LFM2.5-1.2B-Instruct-ft-Q4_0-GGUF](https://huggingface.co/MrTwinCharge/LFM2.5-1.2B-Instruct-ft-Q4_0-GGUF)** — ♥ 1
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-06](archive/2026-12-06.md)
 - [2026-12-05](archive/2026-12-05.md)
 - [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-03](archive/2026-10-03.md)
 - [2026-10-02](archive/2026-10-02.md)
 - [2026-10-01](archive/2026-10-01.md)
-- [2026-09-30](archive/2026-09-30.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
