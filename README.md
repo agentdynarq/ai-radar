@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-07
+## 2026-12-08
 
 ### New AI research · arXiv
 
-- **[Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)** — George Stoica et al. · 2026-12-04
-  <br/>Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or…
-- **[AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)** — Jaden Park et al. · 2026-12-04
-  <br/>Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer fro…
-- **[Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)** — Junyu Ren et al. · 2026-12-04
-  <br/>We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group a…
-- **[PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1)** — Raphaël Couronné et al. · 2026-12-04
-  <br/>We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppo…
-- **[Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1)** — Dongwon Kim et al. · 2026-12-04
-  <br/>World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perc…
-- **[BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment](http://arxiv.org/abs/2612.07929v1)** — Jinrui Fang et al. · 2026-12-04
-  <br/>Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable…
-- **[UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](http://arxiv.org/abs/2612.07926v1)** — Xinyu Guo et al. · 2026-12-04
-  <br/>We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model bud…
-- **[Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality](http://arxiv.org/abs/2612.07921v1)** — Amartya Hatua · 2026-12-04
-  <br/>Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own intern…
+- **[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)** — Ananta R. Bhattarai et al. · 2026-12-07
+  <br/>Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this…
+- **[PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1)** — Yujie Guo et al. · 2026-12-07
+  <br/>On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward me…
+- **[Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1)** — Zixian Ma et al. · 2026-12-07
+  <br/>Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and…
+- **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](http://arxiv.org/abs/2612.11710v1)** — Shantanu Jaiswal et al. · 2026-12-07
+  <br/>Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, c…
+- **[Data-Aware Inductive Miner (Extended Version)](http://arxiv.org/abs/2612.11704v1)** — Margarida Ferreira et al. · 2026-12-07
+  <br/>Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central tas…
+- **[Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own](http://arxiv.org/abs/2612.11691v1)** — Liang Yue et al. · 2026-12-07
+  <br/>When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trac…
+- **[Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL](http://arxiv.org/abs/2612.11688v1)** — Arjun Rao et al. · 2026-12-07
+  <br/>Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can over…
+- **[MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](http://arxiv.org/abs/2612.11687v1)** — Amir Aghdam et al. · 2026-12-07
+  <br/>Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey intera…
 
 ### New model releases · Hugging Face
 
-- **[cooler8/Inkling2-yejintuning1](https://huggingface.co/cooler8/Inkling2-yejintuning1)**
-- **[binmu203-toolathlon/MyAwesomeModel-TestRepo](https://huggingface.co/binmu203-toolathlon/MyAwesomeModel-TestRepo)**
-- **[hisk-ai/qwen3.5-4b-uncensored-GGUF](https://huggingface.co/hisk-ai/qwen3.5-4b-uncensored-GGUF)**
-- **[Lucasgitguy-co/Ultimate-OCR-4-OpenVINO](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-OpenVINO)** — image-text-to-text
-- **[Lucasgitguy-co/Ultimate-OCR-4-MLX](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-MLX)** — image-text-to-text
-- **[0xmoosetestorg/admin-secret-repo](https://huggingface.co/0xmoosetestorg/admin-secret-repo)**
-- **[Yountjuh/MiniMax-H3](https://huggingface.co/Yountjuh/MiniMax-H3)** — image-text-to-video · ♥ 1
-- **[Bbraj/Rajesh](https://huggingface.co/Bbraj/Rajesh)** — ♥ 1
+- **[Geroka/c01-k2-lora-tmp](https://huggingface.co/Geroka/c01-k2-lora-tmp)**
+- **[Victor9944/lab21-qwen3-0.6b-logix-lora](https://huggingface.co/Victor9944/lab21-qwen3-0.6b-logix-lora)** — text-generation
+- **[Victor9944/lab21-qwen3-0.6b-logix-gguf](https://huggingface.co/Victor9944/lab21-qwen3-0.6b-logix-gguf)** — text-generation
+- **[aezggg/chaika-predict](https://huggingface.co/aezggg/chaika-predict)**
+- **[DarrenC26/simple-vae](https://huggingface.co/DarrenC26/simple-vae)**
+- **[guarin/dinov2-image-classification-eurosat-rgb-subset](https://huggingface.co/guarin/dinov2-image-classification-eurosat-rgb-subset)** — image-classification
+- **[Lunfus/nlp-hw4-grpo-rank1](https://huggingface.co/Lunfus/nlp-hw4-grpo-rank1)**
+- **[tsao0003/aa6611a447](https://huggingface.co/tsao0003/aa6611a447)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-08](archive/2026-12-08.md)
 - [2026-12-07](archive/2026-12-07.md)
 - [2026-12-06](archive/2026-12-06.md)
 - [2026-12-05](archive/2026-12-05.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-05](archive/2026-10-05.md)
 - [2026-10-04](archive/2026-10-04.md)
 - [2026-10-03](archive/2026-10-03.md)
-- [2026-10-02](archive/2026-10-02.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
