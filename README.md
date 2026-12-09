@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-08
+## 2026-12-09
 
 ### New AI research · arXiv
 
-- **[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)** — Ananta R. Bhattarai et al. · 2026-12-07
-  <br/>Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this…
-- **[PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1)** — Yujie Guo et al. · 2026-12-07
-  <br/>On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward me…
-- **[Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1)** — Zixian Ma et al. · 2026-12-07
-  <br/>Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and…
-- **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](http://arxiv.org/abs/2612.11710v1)** — Shantanu Jaiswal et al. · 2026-12-07
-  <br/>Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, c…
-- **[Data-Aware Inductive Miner (Extended Version)](http://arxiv.org/abs/2612.11704v1)** — Margarida Ferreira et al. · 2026-12-07
-  <br/>Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central tas…
-- **[Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own](http://arxiv.org/abs/2612.11691v1)** — Liang Yue et al. · 2026-12-07
-  <br/>When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trac…
-- **[Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL](http://arxiv.org/abs/2612.11688v1)** — Arjun Rao et al. · 2026-12-07
-  <br/>Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can over…
-- **[MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](http://arxiv.org/abs/2612.11687v1)** — Amir Aghdam et al. · 2026-12-07
-  <br/>Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey intera…
+- **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1)** — Jiaqi Li et al. · 2026-12-08
+  <br/>We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast,…
+- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](http://arxiv.org/abs/2612.13678v1)** — Niladri Shekhar Dutt et al. · 2026-12-08
+  <br/>Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or…
+- **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](http://arxiv.org/abs/2612.13675v1)** — Yaoyin Zhang et al. · 2026-12-08
+  <br/>As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (R…
+- **[Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1)** — Laurentiu-Georgian Vasilescu et al. · 2026-12-08
+  <br/>AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition…
+- **[Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1)** — Mina Mikhael · 2026-12-08
+  <br/>Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informati…
+- **[Why Does Deep Learning Generalize? Coherent Fitting](http://arxiv.org/abs/2612.13660v1)** — Takuo Hamaguchi · 2026-12-08
+  <br/>Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pr…
+- **[A standardized schema for automated meta-analysis of white-matter tracts literature](http://arxiv.org/abs/2612.13658v1)** — Stephen Kiilu et al. · 2026-12-08
+  <br/>Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, an…
+- **[Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders](http://arxiv.org/abs/2612.13657v1)** — Yong Sheng Koay et al. · 2026-12-08
+  <br/>Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines…
 
 ### New model releases · Hugging Face
 
-- **[Geroka/c01-k2-lora-tmp](https://huggingface.co/Geroka/c01-k2-lora-tmp)**
-- **[Victor9944/lab21-qwen3-0.6b-logix-lora](https://huggingface.co/Victor9944/lab21-qwen3-0.6b-logix-lora)** — text-generation
-- **[Victor9944/lab21-qwen3-0.6b-logix-gguf](https://huggingface.co/Victor9944/lab21-qwen3-0.6b-logix-gguf)** — text-generation
-- **[aezggg/chaika-predict](https://huggingface.co/aezggg/chaika-predict)**
-- **[DarrenC26/simple-vae](https://huggingface.co/DarrenC26/simple-vae)**
-- **[guarin/dinov2-image-classification-eurosat-rgb-subset](https://huggingface.co/guarin/dinov2-image-classification-eurosat-rgb-subset)** — image-classification
-- **[Lunfus/nlp-hw4-grpo-rank1](https://huggingface.co/Lunfus/nlp-hw4-grpo-rank1)**
-- **[tsao0003/aa6611a447](https://huggingface.co/tsao0003/aa6611a447)**
+- **[delip/Rev-gen1-nano-GGUF](https://huggingface.co/delip/Rev-gen1-nano-GGUF)**
+- **[Baguvics/Qwen4-35B-A3B-langleak-fix-GGUF](https://huggingface.co/Baguvics/Qwen4-35B-A3B-langleak-fix-GGUF)**
+- **[sohan958/Kalu-AI-2B-Uncensored](https://huggingface.co/sohan958/Kalu-AI-2B-Uncensored)**
+- **[Thiagofarys/orni-qwen3-gguf](https://huggingface.co/Thiagofarys/orni-qwen3-gguf)**
+- **[Ertugrul1611/AKIL-2.0-107M-MLX-bf16](https://huggingface.co/Ertugrul1611/AKIL-2.0-107M-MLX-bf16)** — text-generation
+- **[LITVA2006/Weight](https://huggingface.co/LITVA2006/Weight)**
+- **[Ertugrul1611/AKIL-2.0-107M-MLX-8bit](https://huggingface.co/Ertugrul1611/AKIL-2.0-107M-MLX-8bit)** — text-generation
+- **[TiGa-RCE/LFM2.5-1.2B-Instruct-Thinking-Claude-High-Reasoning-mlx-oQ2e](https://huggingface.co/TiGa-RCE/LFM2.5-1.2B-Instruct-Thinking-Claude-High-Reasoning-mlx-oQ2e)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-09](archive/2026-12-09.md)
 - [2026-12-08](archive/2026-12-08.md)
 - [2026-12-07](archive/2026-12-07.md)
 - [2026-12-06](archive/2026-12-06.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-06](archive/2026-10-06.md)
 - [2026-10-05](archive/2026-10-05.md)
 - [2026-10-04](archive/2026-10-04.md)
-- [2026-10-03](archive/2026-10-03.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
