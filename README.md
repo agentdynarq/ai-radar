@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-09
+## 2026-12-10
 
 ### New AI research · arXiv
 
-- **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1)** — Jiaqi Li et al. · 2026-12-08
-  <br/>We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast,…
-- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](http://arxiv.org/abs/2612.13678v1)** — Niladri Shekhar Dutt et al. · 2026-12-08
-  <br/>Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or…
-- **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](http://arxiv.org/abs/2612.13675v1)** — Yaoyin Zhang et al. · 2026-12-08
-  <br/>As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (R…
-- **[Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1)** — Laurentiu-Georgian Vasilescu et al. · 2026-12-08
-  <br/>AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition…
-- **[Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1)** — Mina Mikhael · 2026-12-08
-  <br/>Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informati…
-- **[Why Does Deep Learning Generalize? Coherent Fitting](http://arxiv.org/abs/2612.13660v1)** — Takuo Hamaguchi · 2026-12-08
-  <br/>Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pr…
-- **[A standardized schema for automated meta-analysis of white-matter tracts literature](http://arxiv.org/abs/2612.13658v1)** — Stephen Kiilu et al. · 2026-12-08
-  <br/>Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, an…
-- **[Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders](http://arxiv.org/abs/2612.13657v1)** — Yong Sheng Koay et al. · 2026-12-08
-  <br/>Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines…
+- **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)** — Yunjae Won et al. · 2026-12-09
+  <br/>Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Di…
+- **[On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)** — Tianze Jiang et al. · 2026-12-09
+  <br/>We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance…
+- **[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1)** — Congrong Xu et al. · 2026-12-09
+  <br/>Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These…
+- **[CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1)** — Nidhal Jegham et al. · 2026-12-09
+  <br/>As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) method…
+- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1)** — Xvyuan Liu et al. · 2026-12-09
+  <br/>Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action head…
+- **[MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](http://arxiv.org/abs/2612.15467v1)** — Yongjun He et al. · 2026-12-09
+  <br/>Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrentl…
+- **[Proof or Hack? Hacks are Contagious, Intelligence is Less So](http://arxiv.org/abs/2612.15466v1)** — Hongzhou Lin et al. · 2026-12-09
+  <br/>AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the rece…
+- **[Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](http://arxiv.org/abs/2612.15449v1)** — Md Mizanur Rahaman Nayan et al. · 2026-12-09
+  <br/>Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language mo…
 
 ### New model releases · Hugging Face
 
-- **[delip/Rev-gen1-nano-GGUF](https://huggingface.co/delip/Rev-gen1-nano-GGUF)**
-- **[Baguvics/Qwen4-35B-A3B-langleak-fix-GGUF](https://huggingface.co/Baguvics/Qwen4-35B-A3B-langleak-fix-GGUF)**
-- **[sohan958/Kalu-AI-2B-Uncensored](https://huggingface.co/sohan958/Kalu-AI-2B-Uncensored)**
-- **[Thiagofarys/orni-qwen3-gguf](https://huggingface.co/Thiagofarys/orni-qwen3-gguf)**
-- **[Ertugrul1611/AKIL-2.0-107M-MLX-bf16](https://huggingface.co/Ertugrul1611/AKIL-2.0-107M-MLX-bf16)** — text-generation
-- **[LITVA2006/Weight](https://huggingface.co/LITVA2006/Weight)**
-- **[Ertugrul1611/AKIL-2.0-107M-MLX-8bit](https://huggingface.co/Ertugrul1611/AKIL-2.0-107M-MLX-8bit)** — text-generation
-- **[TiGa-RCE/LFM2.5-1.2B-Instruct-Thinking-Claude-High-Reasoning-mlx-oQ2e](https://huggingface.co/TiGa-RCE/LFM2.5-1.2B-Instruct-Thinking-Claude-High-Reasoning-mlx-oQ2e)**
+- **[mcsneto/guardiao-kids-src](https://huggingface.co/mcsneto/guardiao-kids-src)**
+- **[patrickamadeus/webshop_Llama-3.2-3B_SRreal_bs4-s2_ILSR.5000.5248](https://huggingface.co/patrickamadeus/webshop_Llama-3.2-3B_SRreal_bs4-s2_ILSR.5000.5248)**
+- **[mujoosmanovic/redimnet2-b3-onnx](https://huggingface.co/mujoosmanovic/redimnet2-b3-onnx)**
+- **[RS-ALF-Model/webshop-qwen3-1.7b-randfixed43-alllayer-lr1e-5-cp100-20261209](https://huggingface.co/RS-ALF-Model/webshop-qwen3-1.7b-randfixed43-alllayer-lr1e-5-cp100-20261209)**
+- **[DF1024/ASTA-Qwen3-VL-2B](https://huggingface.co/DF1024/ASTA-Qwen3-VL-2B)** — image-text-to-text
+- **[GiaphuNg/qwen35-2b-htkt-ocr-lora-v1](https://huggingface.co/GiaphuNg/qwen35-2b-htkt-ocr-lora-v1)** — text-generation
+- **[gatheluck/vjepa21-vitg-animalclue-stools-probes](https://huggingface.co/gatheluck/vjepa21-vitg-animalclue-stools-probes)**
+- **[J1zzard/Qwen3.8-27B](https://huggingface.co/J1zzard/Qwen3.8-27B)** — image-text-to-text
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-10](archive/2026-12-10.md)
 - [2026-12-09](archive/2026-12-09.md)
 - [2026-12-08](archive/2026-12-08.md)
 - [2026-12-07](archive/2026-12-07.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-07](archive/2026-10-07.md)
 - [2026-10-06](archive/2026-10-06.md)
 - [2026-10-05](archive/2026-10-05.md)
-- [2026-10-04](archive/2026-10-04.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
