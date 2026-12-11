@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-10
+## 2026-12-11
 
 ### New AI research · arXiv
 
-- **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)** — Yunjae Won et al. · 2026-12-09
-  <br/>Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Di…
-- **[On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)** — Tianze Jiang et al. · 2026-12-09
-  <br/>We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance…
-- **[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1)** — Congrong Xu et al. · 2026-12-09
-  <br/>Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These…
-- **[CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1)** — Nidhal Jegham et al. · 2026-12-09
-  <br/>As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) method…
-- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1)** — Xvyuan Liu et al. · 2026-12-09
-  <br/>Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action head…
-- **[MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](http://arxiv.org/abs/2612.15467v1)** — Yongjun He et al. · 2026-12-09
-  <br/>Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrentl…
-- **[Proof or Hack? Hacks are Contagious, Intelligence is Less So](http://arxiv.org/abs/2612.15466v1)** — Hongzhou Lin et al. · 2026-12-09
-  <br/>AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the rece…
-- **[Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](http://arxiv.org/abs/2612.15449v1)** — Md Mizanur Rahaman Nayan et al. · 2026-12-09
-  <br/>Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language mo…
+- **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)** — Kartik Narayan et al. · 2026-12-10
+  <br/>Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mu…
+- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)** — Md Haider Zama et al. · 2026-12-10
+  <br/>Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring…
+- **[Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)** — Alejandro J. Garza et al. · 2026-12-10
+  <br/>All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculat…
+- **[Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1)** — Cheng-De Fan et al. · 2026-12-10
+  <br/>Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the event…
+- **[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1)** — Jiacheng Zhu et al. · 2026-12-10
+  <br/>AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI…
+- **[Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](http://arxiv.org/abs/2612.17326v1)** — Nataliya Kosmyna et al. · 2026-12-10
+  <br/>Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival c…
+- **[PhysHow: Grounding Procedural Knowledge into Physical Experience](http://arxiv.org/abs/2612.17324v1)** — Jieneng Chen et al. · 2026-12-10
+  <br/>Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to "rinse the…
+- **[Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](http://arxiv.org/abs/2612.17322v1)** — Yulun Zhang et al. · 2026-12-10
+  <br/>We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previou…
 
 ### New model releases · Hugging Face
 
-- **[mcsneto/guardiao-kids-src](https://huggingface.co/mcsneto/guardiao-kids-src)**
-- **[patrickamadeus/webshop_Llama-3.2-3B_SRreal_bs4-s2_ILSR.5000.5248](https://huggingface.co/patrickamadeus/webshop_Llama-3.2-3B_SRreal_bs4-s2_ILSR.5000.5248)**
-- **[mujoosmanovic/redimnet2-b3-onnx](https://huggingface.co/mujoosmanovic/redimnet2-b3-onnx)**
-- **[RS-ALF-Model/webshop-qwen3-1.7b-randfixed43-alllayer-lr1e-5-cp100-20261209](https://huggingface.co/RS-ALF-Model/webshop-qwen3-1.7b-randfixed43-alllayer-lr1e-5-cp100-20261209)**
-- **[DF1024/ASTA-Qwen3-VL-2B](https://huggingface.co/DF1024/ASTA-Qwen3-VL-2B)** — image-text-to-text
-- **[GiaphuNg/qwen35-2b-htkt-ocr-lora-v1](https://huggingface.co/GiaphuNg/qwen35-2b-htkt-ocr-lora-v1)** — text-generation
-- **[gatheluck/vjepa21-vitg-animalclue-stools-probes](https://huggingface.co/gatheluck/vjepa21-vitg-animalclue-stools-probes)**
-- **[J1zzard/Qwen3.8-27B](https://huggingface.co/J1zzard/Qwen3.8-27B)** — image-text-to-text
+- **[pmurphy323/q-FrozenLake-v1-4x4-noSlippery](https://huggingface.co/pmurphy323/q-FrozenLake-v1-4x4-noSlippery)**
+- **[kevinrvaz/so101_smolvla_chess_20k](https://huggingface.co/kevinrvaz/so101_smolvla_chess_20k)** — robotics
+- **[wckwan/Alfworld-Qwen3-8B-bstale-ngu-s2000-mb1024-ch028](https://huggingface.co/wckwan/Alfworld-Qwen3-8B-bstale-ngu-s2000-mb1024-ch028)**
+- **[MarBad/siglip2-giant-opt-patch16-384-eng-32768-coco-train_FT](https://huggingface.co/MarBad/siglip2-giant-opt-patch16-384-eng-32768-coco-train_FT)**
+- **[sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6-GGUF](https://huggingface.co/sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6-GGUF)** — text-generation
+- **[mcccccccccccccccccccccc/dreamed-browser-v4-model](https://huggingface.co/mcccccccccccccccccccccc/dreamed-browser-v4-model)**
+- **[MarBad/siglip2-giant-opt-patch16-384-eng-4096-fineweb-2_FT](https://huggingface.co/MarBad/siglip2-giant-opt-patch16-384-eng-4096-fineweb-2_FT)**
+- **[sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6](https://huggingface.co/sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6)** — text-generation
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-11](archive/2026-12-11.md)
 - [2026-12-10](archive/2026-12-10.md)
 - [2026-12-09](archive/2026-12-09.md)
 - [2026-12-08](archive/2026-12-08.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-08](archive/2026-10-08.md)
 - [2026-10-07](archive/2026-10-07.md)
 - [2026-10-06](archive/2026-10-06.md)
-- [2026-10-05](archive/2026-10-05.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
