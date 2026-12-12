@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-11
+## 2026-12-12
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[pmurphy323/q-FrozenLake-v1-4x4-noSlippery](https://huggingface.co/pmurphy323/q-FrozenLake-v1-4x4-noSlippery)**
-- **[kevinrvaz/so101_smolvla_chess_20k](https://huggingface.co/kevinrvaz/so101_smolvla_chess_20k)** — robotics
-- **[wckwan/Alfworld-Qwen3-8B-bstale-ngu-s2000-mb1024-ch028](https://huggingface.co/wckwan/Alfworld-Qwen3-8B-bstale-ngu-s2000-mb1024-ch028)**
-- **[MarBad/siglip2-giant-opt-patch16-384-eng-32768-coco-train_FT](https://huggingface.co/MarBad/siglip2-giant-opt-patch16-384-eng-32768-coco-train_FT)**
-- **[sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6-GGUF](https://huggingface.co/sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6-GGUF)** — text-generation
-- **[mcccccccccccccccccccccc/dreamed-browser-v4-model](https://huggingface.co/mcccccccccccccccccccccc/dreamed-browser-v4-model)**
-- **[MarBad/siglip2-giant-opt-patch16-384-eng-4096-fineweb-2_FT](https://huggingface.co/MarBad/siglip2-giant-opt-patch16-384-eng-4096-fineweb-2_FT)**
-- **[sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6](https://huggingface.co/sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v6)** — text-generation
+- **[asd12edsad12as/MyAwesomeModel-TestRepo](https://huggingface.co/asd12edsad12as/MyAwesomeModel-TestRepo)** — feature-extraction
+- **[flintglass/PrismMCP-Clean-4B-GGUF](https://huggingface.co/flintglass/PrismMCP-Clean-4B-GGUF)**
+- **[bravikron/instant-film-anime-illustrious-lora](https://huggingface.co/bravikron/instant-film-anime-illustrious-lora)** — text-to-image
+- **[bravikron/retro-film-anime-illustrious-lora](https://huggingface.co/bravikron/retro-film-anime-illustrious-lora)** — text-to-image
+- **[loscrossos/Qwen4-35B-A3B-Unbound](https://huggingface.co/loscrossos/Qwen4-35B-A3B-Unbound)** — text-generation
+- **[CKL/crater-t4-selfplay-ckpts](https://huggingface.co/CKL/crater-t4-selfplay-ckpts)**
+- **[Animateus/gemma-4-E4B-sv-da-nb-en-GGUF](https://huggingface.co/Animateus/gemma-4-E4B-sv-da-nb-en-GGUF)**
+- **[ryaluous/norniegreyrat495](https://huggingface.co/ryaluous/norniegreyrat495)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-12](archive/2026-12-12.md)
 - [2026-12-11](archive/2026-12-11.md)
 - [2026-12-10](archive/2026-12-10.md)
 - [2026-12-09](archive/2026-12-09.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-09](archive/2026-10-09.md)
 - [2026-10-08](archive/2026-10-08.md)
 - [2026-10-07](archive/2026-10-07.md)
-- [2026-10-06](archive/2026-10-06.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
