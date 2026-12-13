@@ -15,43 +15,29 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-12
+## 2026-12-13
 
 ### New AI research · arXiv
 
-- **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)** — Kartik Narayan et al. · 2026-12-10
-  <br/>Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mu…
-- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)** — Md Haider Zama et al. · 2026-12-10
-  <br/>Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring…
-- **[Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)** — Alejandro J. Garza et al. · 2026-12-10
-  <br/>All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculat…
-- **[Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1)** — Cheng-De Fan et al. · 2026-12-10
-  <br/>Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the event…
-- **[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1)** — Jiacheng Zhu et al. · 2026-12-10
-  <br/>AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI…
-- **[Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](http://arxiv.org/abs/2612.17326v1)** — Nataliya Kosmyna et al. · 2026-12-10
-  <br/>Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival c…
-- **[PhysHow: Grounding Procedural Knowledge into Physical Experience](http://arxiv.org/abs/2612.17324v1)** — Jieneng Chen et al. · 2026-12-10
-  <br/>Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to "rinse the…
-- **[Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](http://arxiv.org/abs/2612.17322v1)** — Yulun Zhang et al. · 2026-12-10
-  <br/>We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previou…
+_No papers fetched today._
 
 ### New model releases · Hugging Face
 
-- **[asd12edsad12as/MyAwesomeModel-TestRepo](https://huggingface.co/asd12edsad12as/MyAwesomeModel-TestRepo)** — feature-extraction
-- **[flintglass/PrismMCP-Clean-4B-GGUF](https://huggingface.co/flintglass/PrismMCP-Clean-4B-GGUF)**
-- **[bravikron/instant-film-anime-illustrious-lora](https://huggingface.co/bravikron/instant-film-anime-illustrious-lora)** — text-to-image
-- **[bravikron/retro-film-anime-illustrious-lora](https://huggingface.co/bravikron/retro-film-anime-illustrious-lora)** — text-to-image
-- **[loscrossos/Qwen4-35B-A3B-Unbound](https://huggingface.co/loscrossos/Qwen4-35B-A3B-Unbound)** — text-generation
-- **[CKL/crater-t4-selfplay-ckpts](https://huggingface.co/CKL/crater-t4-selfplay-ckpts)**
-- **[Animateus/gemma-4-E4B-sv-da-nb-en-GGUF](https://huggingface.co/Animateus/gemma-4-E4B-sv-da-nb-en-GGUF)**
-- **[ryaluous/norniegreyrat495](https://huggingface.co/ryaluous/norniegreyrat495)**
+- **[Xylolabs/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4](https://huggingface.co/Xylolabs/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4)**
+- **[Asaad0090/waiIllustriousSDXL-v130](https://huggingface.co/Asaad0090/waiIllustriousSDXL-v130)**
+- **[sergei23090/Qwen4-35B-A3B-W4A16-AutoRound-Russian-Fix-Head](https://huggingface.co/sergei23090/Qwen4-35B-A3B-W4A16-AutoRound-Russian-Fix-Head)**
+- **[owenflem/ppo-LunarLander-v3](https://huggingface.co/owenflem/ppo-LunarLander-v3)** — reinforcement-learning
+- **[flintglass/Gemma-4-26B-A4B-PrismPatch-GGUF](https://huggingface.co/flintglass/Gemma-4-26B-A4B-PrismPatch-GGUF)**
+- **[OmniJev/Seligo2-31B-GGUF](https://huggingface.co/OmniJev/Seligo2-31B-GGUF)**
+- **[RaccedAI/kitten-qwen4-35b-s2s](https://huggingface.co/RaccedAI/kitten-qwen4-35b-s2s)** — audio-to-audio
+- **[Asaad0090/juggernautXL-ragnarok-2](https://huggingface.co/Asaad0090/juggernautXL-ragnarok-2)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-13](archive/2026-12-13.md)
 - [2026-12-12](archive/2026-12-12.md)
 - [2026-12-11](archive/2026-12-11.md)
 - [2026-12-10](archive/2026-12-10.md)
@@ -111,7 +97,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-10](archive/2026-10-10.md)
 - [2026-10-09](archive/2026-10-09.md)
 - [2026-10-08](archive/2026-10-08.md)
-- [2026-10-07](archive/2026-10-07.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
