@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-15
+## 2026-12-16
 
 ### New AI research · arXiv
 
-- **[SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)** — Qinpei Luo et al. · 2026-12-11
-  <br/>Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical enginee…
-- **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)** — Sara Pieri et al. · 2026-12-11
-  <br/>Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and ada…
-- **[Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)** — Yining Yuan et al. · 2026-12-11
-  <br/>Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalis…
-- **[EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1)** — Syamantak Kumar et al. · 2026-12-11
-  <br/>We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered lat…
-- **[Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](http://arxiv.org/abs/2612.19029v1)** — Daniel Sanchez et al. · 2026-12-11
-  <br/>Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in da…
-- **[True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](http://arxiv.org/abs/2612.19027v1)** — Jenny Kunz · 2026-12-11
-  <br/>Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually render…
-- **[A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](http://arxiv.org/abs/2612.19026v1)** — Dheeraj Vattikonda et al. · 2026-12-11
-  <br/>Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful f…
-- **[PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](http://arxiv.org/abs/2612.19022v1)** — Guoyue Xu et al. · 2026-12-11
-  <br/>Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous,…
+- **[Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models](http://arxiv.org/abs/2612.23672v1)** — Da Long et al. · 2026-12-15
+  <br/>Computed torque control improves tracking by accounting for multibody dynamics, yet most robots rely on position control because real transmissions, including gear reductions, introduce backlash, vib…
+- **[StrWAEs to Invariant Representations](http://arxiv.org/abs/2612.23671v1)** — Hyunjong Lee et al. · 2026-12-15
+  <br/>Autoencoders have become an indispensable tool for generative modeling and representation learning in high dimensions. Imposing structural constraints such as conditional independence in order to cap…
+- **[LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](http://arxiv.org/abs/2612.23670v1)** — Jeffery Wu · 2026-12-15
+  <br/>A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument t…
+- **[How Context Shapes Linguistic Judgment by Humans and Models](http://arxiv.org/abs/2612.23666v1)** — Hyewon Jang et al. · 2026-12-15
+  <br/>We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance). We find that context raises sentence relatedness judgment by humans overall…
+- **[ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](http://arxiv.org/abs/2612.23665v1)** — Jeffery Wu · 2026-12-15
+  <br/>Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples…
+- **[InDIM: Compact Encoders for Indian Languages](http://arxiv.org/abs/2612.23664v1)** — Sudalai Rajkumar et al. · 2026-12-15
+  <br/>Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameter…
+- **[STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction](http://arxiv.org/abs/2612.23663v1)** — Hongyu Lin et al. · 2026-12-15
+  <br/>Sparse electroencephalography (EEG) montages reduce acquisition burden in affective analysis of responses to multimedia content, but make dense scalp-signal reconstruction underdetermined. We present…
+- **[CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation](http://arxiv.org/abs/2612.23656v1)** — Quang Anh Pham et al. · 2026-12-15
+  <br/>Cross-domain offline reinforcement learning (RL) improves policy learning in a data-limited target domain by leveraging offline data from a source domain with different transition dynamics. However,…
 
 ### New model releases · Hugging Face
 
-- **[boamjacob/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF](https://huggingface.co/boamjacob/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF)** — image-text-to-text
-- **[thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT-ThinkSafe-Newmix-ArgmaxScore1-lr1e-5-2ep-step333](https://huggingface.co/thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT-ThinkSafe-Newmix-ArgmaxScore1-lr1e-5-2ep-step333)**
-- **[neodium02/fdm27b-archive-envsft-nokl](https://huggingface.co/neodium02/fdm27b-archive-envsft-nokl)**
-- **[mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo](https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo)** — feature-extraction
-- **[bench-induction-ai/MyAwesomeModel-TestRepo](https://huggingface.co/bench-induction-ai/MyAwesomeModel-TestRepo)** — feature-extraction
-- **[loom-fun-staging/Inkling-2-Mini-Loom-780M-890M](https://huggingface.co/loom-fun-staging/Inkling-2-Mini-Loom-780M-890M)** — image-text-to-text
-- **[intel-ai/diffusiongemma-26B-A4B-it-MXFP8-CT-RTN-AutoRound](https://huggingface.co/intel-ai/diffusiongemma-26B-A4B-it-MXFP8-CT-RTN-AutoRound)**
-- **[sanggusti/gsm8k-bjn-s01c_language_medium-qwen35-2b-sft-r2](https://huggingface.co/sanggusti/gsm8k-bjn-s01c_language_medium-qwen35-2b-sft-r2)** — text-generation
+- **[kanatbek1995/tachki](https://huggingface.co/kanatbek1995/tachki)**
+- **[eric-z2/Qwen2.5-7B-Instruct-SF-matched-control-lora_seed_42](https://huggingface.co/eric-z2/Qwen2.5-7B-Instruct-SF-matched-control-lora_seed_42)**
+- **[jaggu11jj/paddy-disease-models](https://huggingface.co/jaggu11jj/paddy-disease-models)**
+- **[StanleyYang/so101-multitask-dagger-mt06-ensemble](https://huggingface.co/StanleyYang/so101-multitask-dagger-mt06-ensemble)**
+- **[larabarros/microduck-sprint-primeira](https://huggingface.co/larabarros/microduck-sprint-primeira)** — robotics
+- **[ducha2/sf-doom-health-gathering](https://huggingface.co/ducha2/sf-doom-health-gathering)** — reinforcement-learning
+- **[ducha2/ppo-LunarLander-deep-rl-course](https://huggingface.co/ducha2/ppo-LunarLander-deep-rl-course)** — reinforcement-learning
+- **[ducha2/MLAgents-SoccerTwos](https://huggingface.co/ducha2/MLAgents-SoccerTwos)** — reinforcement-learning
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-16](archive/2026-12-16.md)
 - [2026-12-15](archive/2026-12-15.md)
 - [2026-12-13](archive/2026-12-13.md)
 - [2026-12-12](archive/2026-12-12.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-12](archive/2026-10-12.md)
 - [2026-10-11](archive/2026-10-11.md)
 - [2026-10-10](archive/2026-10-10.md)
-- [2026-10-09](archive/2026-10-09.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
