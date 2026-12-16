@@ -19,33 +19,33 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New AI research · arXiv
 
-- **[Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models](http://arxiv.org/abs/2612.23672v1)** — Da Long et al. · 2026-12-15
-  <br/>Computed torque control improves tracking by accounting for multibody dynamics, yet most robots rely on position control because real transmissions, including gear reductions, introduce backlash, vib…
-- **[StrWAEs to Invariant Representations](http://arxiv.org/abs/2612.23671v1)** — Hyunjong Lee et al. · 2026-12-15
-  <br/>Autoencoders have become an indispensable tool for generative modeling and representation learning in high dimensions. Imposing structural constraints such as conditional independence in order to cap…
-- **[LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](http://arxiv.org/abs/2612.23670v1)** — Jeffery Wu · 2026-12-15
-  <br/>A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument t…
-- **[How Context Shapes Linguistic Judgment by Humans and Models](http://arxiv.org/abs/2612.23666v1)** — Hyewon Jang et al. · 2026-12-15
-  <br/>We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance). We find that context raises sentence relatedness judgment by humans overall…
-- **[ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](http://arxiv.org/abs/2612.23665v1)** — Jeffery Wu · 2026-12-15
-  <br/>Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples…
-- **[InDIM: Compact Encoders for Indian Languages](http://arxiv.org/abs/2612.23664v1)** — Sudalai Rajkumar et al. · 2026-12-15
-  <br/>Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameter…
-- **[STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction](http://arxiv.org/abs/2612.23663v1)** — Hongyu Lin et al. · 2026-12-15
-  <br/>Sparse electroencephalography (EEG) montages reduce acquisition burden in affective analysis of responses to multimedia content, but make dense scalp-signal reconstruction underdetermined. We present…
-- **[CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation](http://arxiv.org/abs/2612.23656v1)** — Quang Anh Pham et al. · 2026-12-15
-  <br/>Cross-domain offline reinforcement learning (RL) improves policy learning in a data-limited target domain by leveraging offline data from a source domain with different transition dynamics. However,…
+- **[ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)** — Ardalan Aryashad et al. · 2026-12-15
+  <br/>Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and…
+- **[PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)** — Yuze Cai et al. · 2026-12-15
+  <br/>Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBo…
+- **[SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](http://arxiv.org/abs/2612.25141v1)** — Viet Nguyen et al. · 2026-12-15
+  <br/>Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challeng…
+- **[BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1)** — Walter Simoncini et al. · 2026-12-15
+  <br/>Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights se…
+- **[The Case for Machine Cognition](http://arxiv.org/abs/2612.25135v1)** — Adrian de Wynter et al. · 2026-12-15
+  <br/>Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on th…
+- **[Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](http://arxiv.org/abs/2612.25133v1)** — Benjamin Huth et al. · 2026-12-15
+  <br/>Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they…
+- **[Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](http://arxiv.org/abs/2612.25128v1)** — Haochen Luo Qi Liu · 2026-12-15
+  <br/>Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We…
+- **[RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](http://arxiv.org/abs/2612.25122v1)** — Weiye Hu et al. · 2026-12-15
+  <br/>Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). H…
 
 ### New model releases · Hugging Face
 
-- **[kanatbek1995/tachki](https://huggingface.co/kanatbek1995/tachki)**
-- **[eric-z2/Qwen2.5-7B-Instruct-SF-matched-control-lora_seed_42](https://huggingface.co/eric-z2/Qwen2.5-7B-Instruct-SF-matched-control-lora_seed_42)**
-- **[jaggu11jj/paddy-disease-models](https://huggingface.co/jaggu11jj/paddy-disease-models)**
-- **[StanleyYang/so101-multitask-dagger-mt06-ensemble](https://huggingface.co/StanleyYang/so101-multitask-dagger-mt06-ensemble)**
-- **[larabarros/microduck-sprint-primeira](https://huggingface.co/larabarros/microduck-sprint-primeira)** — robotics
-- **[ducha2/sf-doom-health-gathering](https://huggingface.co/ducha2/sf-doom-health-gathering)** — reinforcement-learning
-- **[ducha2/ppo-LunarLander-deep-rl-course](https://huggingface.co/ducha2/ppo-LunarLander-deep-rl-course)** — reinforcement-learning
-- **[ducha2/MLAgents-SoccerTwos](https://huggingface.co/ducha2/MLAgents-SoccerTwos)** — reinforcement-learning
+- **[hf-intelligence-index/Qwen2.5-0.5B-Instruct-supplier-invoices-lora](https://huggingface.co/hf-intelligence-index/Qwen2.5-0.5B-Instruct-supplier-invoices-lora)**
+- **[lllzt/cohere-transcribe-2-hexagon-v75](https://huggingface.co/lllzt/cohere-transcribe-2-hexagon-v75)** — automatic-speech-recognition
+- **[XformAI-india/Flan-T5-small-xrt](https://huggingface.co/XformAI-india/Flan-T5-small-xrt)**
+- **[O-Romanovskay81/1](https://huggingface.co/O-Romanovskay81/1)**
+- **[MakcDutch/qwen3-4b-ua-gec-lora](https://huggingface.co/MakcDutch/qwen3-4b-ua-gec-lora)**
+- **[moteml/label-columns-91](https://huggingface.co/moteml/label-columns-91)**
+- **[ET/gemma-2-2b_ultrachat_full_42](https://huggingface.co/ET/gemma-2-2b_ultrachat_full_42)**
+- **[grahamwichhh/pi0_v8_test](https://huggingface.co/grahamwichhh/pi0_v8_test)**
 
 <!-- LATEST:END -->
 
