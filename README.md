@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-16
+## 2026-12-17
 
 ### New AI research · arXiv
 
-- **[ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)** — Ardalan Aryashad et al. · 2026-12-15
-  <br/>Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and…
-- **[PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)** — Yuze Cai et al. · 2026-12-15
-  <br/>Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBo…
-- **[SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](http://arxiv.org/abs/2612.25141v1)** — Viet Nguyen et al. · 2026-12-15
-  <br/>Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challeng…
-- **[BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1)** — Walter Simoncini et al. · 2026-12-15
-  <br/>Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights se…
-- **[The Case for Machine Cognition](http://arxiv.org/abs/2612.25135v1)** — Adrian de Wynter et al. · 2026-12-15
-  <br/>Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on th…
-- **[Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](http://arxiv.org/abs/2612.25133v1)** — Benjamin Huth et al. · 2026-12-15
-  <br/>Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they…
-- **[Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](http://arxiv.org/abs/2612.25128v1)** — Haochen Luo Qi Liu · 2026-12-15
-  <br/>Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We…
-- **[RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](http://arxiv.org/abs/2612.25122v1)** — Weiye Hu et al. · 2026-12-15
-  <br/>Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). H…
+- **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)** — Shilong Zhang et al. · 2026-12-16
+  <br/>The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean…
+- **[Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)** — Akshat Gupta et al. · 2026-12-16
+  <br/>Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution whil…
+- **[MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)** — Tingyi Yang et al. · 2026-12-16
+  <br/>Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivi…
+- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1)** — Or Tal et al. · 2026-12-16
+  <br/>In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems s…
+- **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1)** — Chao Liu et al. · 2026-12-16
+  <br/>Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, how…
+- **[Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](http://arxiv.org/abs/2612.27214v1)** — Mantas Mazeika et al. · 2026-12-16
+  <br/>Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, wit…
+- **[Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](http://arxiv.org/abs/2612.27211v1)** — Ruirong Huang et al. · 2026-12-16
+  <br/>AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so v…
+- **[Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](http://arxiv.org/abs/2612.27198v1)** — Tom Hickling et al. · 2026-12-16
+  <br/>This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generat…
 
 ### New model releases · Hugging Face
 
-- **[hf-intelligence-index/Qwen2.5-0.5B-Instruct-supplier-invoices-lora](https://huggingface.co/hf-intelligence-index/Qwen2.5-0.5B-Instruct-supplier-invoices-lora)**
-- **[lllzt/cohere-transcribe-2-hexagon-v75](https://huggingface.co/lllzt/cohere-transcribe-2-hexagon-v75)** — automatic-speech-recognition
-- **[XformAI-india/Flan-T5-small-xrt](https://huggingface.co/XformAI-india/Flan-T5-small-xrt)**
-- **[O-Romanovskay81/1](https://huggingface.co/O-Romanovskay81/1)**
-- **[MakcDutch/qwen3-4b-ua-gec-lora](https://huggingface.co/MakcDutch/qwen3-4b-ua-gec-lora)**
-- **[moteml/label-columns-91](https://huggingface.co/moteml/label-columns-91)**
-- **[ET/gemma-2-2b_ultrachat_full_42](https://huggingface.co/ET/gemma-2-2b_ultrachat_full_42)**
-- **[grahamwichhh/pi0_v8_test](https://huggingface.co/grahamwichhh/pi0_v8_test)**
+- **[Cisco1963/llmplasticity-en_never_8-d0.5-c0.9-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-en_never_8-d0.5-c0.9-r0.2-s42)**
+- **[yrpark/pi05-robocasa365-garnish-pancake](https://huggingface.co/yrpark/pi05-robocasa365-garnish-pancake)**
+- **[IteraCompute/Qwen3-Coder-Next-MXFP4](https://huggingface.co/IteraCompute/Qwen3-Coder-Next-MXFP4)**
+- **[dendriteholdings/Ingot-X-Affine-9B](https://huggingface.co/dendriteholdings/Ingot-X-Affine-9B)**
+- **[samajved5555/gtasanandreasmodapk](https://huggingface.co/samajved5555/gtasanandreasmodapk)**
+- **[hejinqiu/uni-hamgnn-soc](https://huggingface.co/hejinqiu/uni-hamgnn-soc)**
+- **[AAAbid/thermometer100](https://huggingface.co/AAAbid/thermometer100)**
+- **[Nhat42/devdesk-sql-copilot-lora](https://huggingface.co/Nhat42/devdesk-sql-copilot-lora)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-17](archive/2026-12-17.md)
 - [2026-12-16](archive/2026-12-16.md)
 - [2026-12-15](archive/2026-12-15.md)
 - [2026-12-13](archive/2026-12-13.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-13](archive/2026-10-13.md)
 - [2026-10-12](archive/2026-10-12.md)
 - [2026-10-11](archive/2026-10-11.md)
-- [2026-10-10](archive/2026-10-10.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
