@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-17
+## 2026-12-18
 
 ### New AI research · arXiv
 
-- **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)** — Shilong Zhang et al. · 2026-12-16
-  <br/>The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean…
-- **[Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)** — Akshat Gupta et al. · 2026-12-16
-  <br/>Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution whil…
-- **[MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)** — Tingyi Yang et al. · 2026-12-16
-  <br/>Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivi…
-- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1)** — Or Tal et al. · 2026-12-16
-  <br/>In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems s…
-- **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1)** — Chao Liu et al. · 2026-12-16
-  <br/>Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, how…
-- **[Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](http://arxiv.org/abs/2612.27214v1)** — Mantas Mazeika et al. · 2026-12-16
-  <br/>Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, wit…
-- **[Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](http://arxiv.org/abs/2612.27211v1)** — Ruirong Huang et al. · 2026-12-16
-  <br/>AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so v…
-- **[Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](http://arxiv.org/abs/2612.27198v1)** — Tom Hickling et al. · 2026-12-16
-  <br/>This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generat…
+- **[On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1)** — Konstantinos Kalyfommatos et al. · 2026-12-17
+  <br/>Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of d…
+- **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)** — Shravan Venkatraman et al. · 2026-12-17
+  <br/>Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We…
+- **[Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1)** — Umair Nawaz et al. · 2026-12-17
+  <br/>Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error…
+- **[Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)** — Andreas Bjerregaard et al. · 2026-12-17
+  <br/>Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tr…
+- **[Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1)** — Zehao Chen et al. · 2026-12-17
+  <br/>Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-tw…
+- **[Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1)** — Eliot Xing et al. · 2026-12-17
+  <br/>GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable…
+- **[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](http://arxiv.org/abs/2612.29424v1)** — Qingle Liu et al. · 2026-12-17
+  <br/>Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, h…
+- **[Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](http://arxiv.org/abs/2612.29421v1)** — Tommaso Galliena et al. · 2026-12-17
+  <br/>Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rathe…
 
 ### New model releases · Hugging Face
 
-- **[Cisco1963/llmplasticity-en_never_8-d0.5-c0.9-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-en_never_8-d0.5-c0.9-r0.2-s42)**
-- **[yrpark/pi05-robocasa365-garnish-pancake](https://huggingface.co/yrpark/pi05-robocasa365-garnish-pancake)**
-- **[IteraCompute/Qwen3-Coder-Next-MXFP4](https://huggingface.co/IteraCompute/Qwen3-Coder-Next-MXFP4)**
-- **[dendriteholdings/Ingot-X-Affine-9B](https://huggingface.co/dendriteholdings/Ingot-X-Affine-9B)**
-- **[samajved5555/gtasanandreasmodapk](https://huggingface.co/samajved5555/gtasanandreasmodapk)**
-- **[hejinqiu/uni-hamgnn-soc](https://huggingface.co/hejinqiu/uni-hamgnn-soc)**
-- **[AAAbid/thermometer100](https://huggingface.co/AAAbid/thermometer100)**
-- **[Nhat42/devdesk-sql-copilot-lora](https://huggingface.co/Nhat42/devdesk-sql-copilot-lora)**
+- **[7bou1git/lfs-pr-scope-8fc7d89b4d62](https://huggingface.co/7bou1git/lfs-pr-scope-8fc7d89b4d62)**
+- **[mohamed40/electrician-safety-detection](https://huggingface.co/mohamed40/electrician-safety-detection)**
+- **[allenc87/DeepSeek-V4.1-Flash-1214-TrellisMX-2.35bpw-WARMIND-DUO-FLARE-GB10-TP2](https://huggingface.co/allenc87/DeepSeek-V4.1-Flash-1214-TrellisMX-2.35bpw-WARMIND-DUO-FLARE-GB10-TP2)**
+- **[easyminnn/univtac-pull-out-key-roi-crop-v2-preserve-s4-bs256-5k](https://huggingface.co/easyminnn/univtac-pull-out-key-roi-crop-v2-preserve-s4-bs256-5k)**
+- **[Xylolabs/Mistral-Nemo-Instruct-2407-QC](https://huggingface.co/Xylolabs/Mistral-Nemo-Instruct-2407-QC)** — text-generation
+- **[shareit/gemma-4-12b-super](https://huggingface.co/shareit/gemma-4-12b-super)** — any-to-any
+- **[hletrd/gemma-4-12B-it-Uncensored-MLX-4bit](https://huggingface.co/hletrd/gemma-4-12B-it-Uncensored-MLX-4bit)**
+- **[JanSchachtschabel/Qwen4-35B-A3B-Deutsch-Fix3-Strata](https://huggingface.co/JanSchachtschabel/Qwen4-35B-A3B-Deutsch-Fix3-Strata)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-18](archive/2026-12-18.md)
 - [2026-12-17](archive/2026-12-17.md)
 - [2026-12-16](archive/2026-12-16.md)
 - [2026-12-15](archive/2026-12-15.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-14](archive/2026-10-14.md)
 - [2026-10-13](archive/2026-10-13.md)
 - [2026-10-12](archive/2026-10-12.md)
-- [2026-10-11](archive/2026-10-11.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
