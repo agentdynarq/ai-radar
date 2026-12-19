@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-18
+## 2026-12-19
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[7bou1git/lfs-pr-scope-8fc7d89b4d62](https://huggingface.co/7bou1git/lfs-pr-scope-8fc7d89b4d62)**
-- **[mohamed40/electrician-safety-detection](https://huggingface.co/mohamed40/electrician-safety-detection)**
-- **[allenc87/DeepSeek-V4.1-Flash-1214-TrellisMX-2.35bpw-WARMIND-DUO-FLARE-GB10-TP2](https://huggingface.co/allenc87/DeepSeek-V4.1-Flash-1214-TrellisMX-2.35bpw-WARMIND-DUO-FLARE-GB10-TP2)**
-- **[easyminnn/univtac-pull-out-key-roi-crop-v2-preserve-s4-bs256-5k](https://huggingface.co/easyminnn/univtac-pull-out-key-roi-crop-v2-preserve-s4-bs256-5k)**
-- **[Xylolabs/Mistral-Nemo-Instruct-2407-QC](https://huggingface.co/Xylolabs/Mistral-Nemo-Instruct-2407-QC)** — text-generation
-- **[shareit/gemma-4-12b-super](https://huggingface.co/shareit/gemma-4-12b-super)** — any-to-any
-- **[hletrd/gemma-4-12B-it-Uncensored-MLX-4bit](https://huggingface.co/hletrd/gemma-4-12B-it-Uncensored-MLX-4bit)**
-- **[JanSchachtschabel/Qwen4-35B-A3B-Deutsch-Fix3-Strata](https://huggingface.co/JanSchachtschabel/Qwen4-35B-A3B-Deutsch-Fix3-Strata)**
+- **[sheralisaleem/slm-277m-fineweb-edu-chat](https://huggingface.co/sheralisaleem/slm-277m-fineweb-edu-chat)**
+- **[Cisco1963/llmplasticity-nl_never_8-d0.1-c0.999-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-nl_never_8-d0.1-c0.999-r0.2-s42)**
+- **[hamza-talal/hams-demo-weights](https://huggingface.co/hamza-talal/hams-demo-weights)**
+- **[jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Basalt](https://huggingface.co/jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Basalt)** — text-generation
+- **[agentlime8824/limegate-relay](https://huggingface.co/agentlime8824/limegate-relay)**
+- **[jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Maya](https://huggingface.co/jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Maya)** — text-generation
+- **[ichibanm/Mistral-Multimodal-Embed-1B-XENO](https://huggingface.co/ichibanm/Mistral-Multimodal-Embed-1B-XENO)**
+- **[vanshnawander/Dream-v0-Instruct-7B-SliceGPT-20-LoRA](https://huggingface.co/vanshnawander/Dream-v0-Instruct-7B-SliceGPT-20-LoRA)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-19](archive/2026-12-19.md)
 - [2026-12-18](archive/2026-12-18.md)
 - [2026-12-17](archive/2026-12-17.md)
 - [2026-12-16](archive/2026-12-16.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-15](archive/2026-10-15.md)
 - [2026-10-14](archive/2026-10-14.md)
 - [2026-10-13](archive/2026-10-13.md)
-- [2026-10-12](archive/2026-10-12.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
