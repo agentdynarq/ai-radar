@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-19
+## 2026-12-20
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[sheralisaleem/slm-277m-fineweb-edu-chat](https://huggingface.co/sheralisaleem/slm-277m-fineweb-edu-chat)**
-- **[Cisco1963/llmplasticity-nl_never_8-d0.1-c0.999-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-nl_never_8-d0.1-c0.999-r0.2-s42)**
-- **[hamza-talal/hams-demo-weights](https://huggingface.co/hamza-talal/hams-demo-weights)**
-- **[jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Basalt](https://huggingface.co/jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Basalt)** — text-generation
-- **[agentlime8824/limegate-relay](https://huggingface.co/agentlime8824/limegate-relay)**
-- **[jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Maya](https://huggingface.co/jikadafu/NemoChonk-Nano-95B-A7B-Preview-NSFW-Uncensored-Maya)** — text-generation
-- **[ichibanm/Mistral-Multimodal-Embed-1B-XENO](https://huggingface.co/ichibanm/Mistral-Multimodal-Embed-1B-XENO)**
-- **[vanshnawander/Dream-v0-Instruct-7B-SliceGPT-20-LoRA](https://huggingface.co/vanshnawander/Dream-v0-Instruct-7B-SliceGPT-20-LoRA)**
+- **[ggufvault/code-any-shape-4b-i1-GGUF](https://huggingface.co/ggufvault/code-any-shape-4b-i1-GGUF)**
+- **[unamed12/reasoning-pdpo_sftcs1.4k__plus__mc_cbase_lr2e-7_beta0.05](https://huggingface.co/unamed12/reasoning-pdpo_sftcs1.4k__plus__mc_cbase_lr2e-7_beta0.05)**
+- **[Serkan007/SmolLM3-3B-LiteRT-LM](https://huggingface.co/Serkan007/SmolLM3-3B-LiteRT-LM)**
+- **[domain-specific-clts/g2b-toxicity-res-0p6m](https://huggingface.co/domain-specific-clts/g2b-toxicity-res-0p6m)**
+- **[pribeiro99/muse-glimmer-thor-spark](https://huggingface.co/pribeiro99/muse-glimmer-thor-spark)**
+- **[mateza/nova-voice](https://huggingface.co/mateza/nova-voice)** — text-to-speech
+- **[OpenSiOQ/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/OpenSiOQ/NemoChonk-Nano-95B-A7B-Preview)** — image-text-to-text
+- **[DDGRCF/nlsh-gui-qwen3-0.6b-gguf](https://huggingface.co/DDGRCF/nlsh-gui-qwen3-0.6b-gguf)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-20](archive/2026-12-20.md)
 - [2026-12-19](archive/2026-12-19.md)
 - [2026-12-18](archive/2026-12-18.md)
 - [2026-12-17](archive/2026-12-17.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-16](archive/2026-10-16.md)
 - [2026-10-15](archive/2026-10-15.md)
 - [2026-10-14](archive/2026-10-14.md)
-- [2026-10-13](archive/2026-10-13.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
