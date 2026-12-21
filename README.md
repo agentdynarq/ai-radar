@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-20
+## 2026-12-21
 
 ### New AI research · arXiv
 
-- **[On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1)** — Konstantinos Kalyfommatos et al. · 2026-12-17
-  <br/>Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of d…
-- **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)** — Shravan Venkatraman et al. · 2026-12-17
-  <br/>Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We…
-- **[Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1)** — Umair Nawaz et al. · 2026-12-17
-  <br/>Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error…
-- **[Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)** — Andreas Bjerregaard et al. · 2026-12-17
-  <br/>Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tr…
-- **[Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1)** — Zehao Chen et al. · 2026-12-17
-  <br/>Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-tw…
-- **[Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1)** — Eliot Xing et al. · 2026-12-17
-  <br/>GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable…
-- **[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](http://arxiv.org/abs/2612.29424v1)** — Qingle Liu et al. · 2026-12-17
-  <br/>Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, h…
-- **[Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](http://arxiv.org/abs/2612.29421v1)** — Tommaso Galliena et al. · 2026-12-17
-  <br/>Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rathe…
+- **[CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)** — Morgan Fung et al. · 2026-12-18
+  <br/>Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite t…
+- **[WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)** — Kiet A. Nguyen et al. · 2026-12-18
+  <br/>Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a f…
+- **[Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)** — Georgy Noarov · 2026-12-18
+  <br/>We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient…
+- **[Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](http://arxiv.org/abs/2612.31348v1)** — Jason Z. Kim et al. · 2026-12-18
+  <br/>Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genom…
+- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)** — Rui Li et al. · 2026-12-18
+  <br/>While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open que…
+- **[One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](http://arxiv.org/abs/2612.31335v1)** — Karol Musielinski et al. · 2026-12-18
+  <br/>MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test…
+- **[FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones](http://arxiv.org/abs/2612.31333v1)** — Barbora Barancikova et al. · 2026-12-18
+  <br/>In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions…
+- **[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](http://arxiv.org/abs/2612.31328v1)** — Ethan Mendes et al. · 2026-12-18
+  <br/>Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottle…
 
 ### New model releases · Hugging Face
 
-- **[ggufvault/code-any-shape-4b-i1-GGUF](https://huggingface.co/ggufvault/code-any-shape-4b-i1-GGUF)**
-- **[unamed12/reasoning-pdpo_sftcs1.4k__plus__mc_cbase_lr2e-7_beta0.05](https://huggingface.co/unamed12/reasoning-pdpo_sftcs1.4k__plus__mc_cbase_lr2e-7_beta0.05)**
-- **[Serkan007/SmolLM3-3B-LiteRT-LM](https://huggingface.co/Serkan007/SmolLM3-3B-LiteRT-LM)**
-- **[domain-specific-clts/g2b-toxicity-res-0p6m](https://huggingface.co/domain-specific-clts/g2b-toxicity-res-0p6m)**
-- **[pribeiro99/muse-glimmer-thor-spark](https://huggingface.co/pribeiro99/muse-glimmer-thor-spark)**
-- **[mateza/nova-voice](https://huggingface.co/mateza/nova-voice)** — text-to-speech
-- **[OpenSiOQ/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/OpenSiOQ/NemoChonk-Nano-95B-A7B-Preview)** — image-text-to-text
-- **[DDGRCF/nlsh-gui-qwen3-0.6b-gguf](https://huggingface.co/DDGRCF/nlsh-gui-qwen3-0.6b-gguf)**
+- **[allenxinn/OrbitVLN-08B](https://huggingface.co/allenxinn/OrbitVLN-08B)**
+- **[karwin7664/BX-Gemma-4-31B-Win16G-DFlash-VTQ](https://huggingface.co/karwin7664/BX-Gemma-4-31B-Win16G-DFlash-VTQ)**
+- **[irtzaaa/happywan](https://huggingface.co/irtzaaa/happywan)**
+- **[sankity/opus-mt-en-ja-ct2-int8](https://huggingface.co/sankity/opus-mt-en-ja-ct2-int8)** — translation
+- **[8Astral8/Skynet_Halogen_Sim_test](https://huggingface.co/8Astral8/Skynet_Halogen_Sim_test)**
+- **[daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-libertarian-s2](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-libertarian-s2)**
+- **[dionaditya/minicpm5-bonsai-ternary](https://huggingface.co/dionaditya/minicpm5-bonsai-ternary)**
+- **[mradermacher/Khlui-1.0-4B-GGUF](https://huggingface.co/mradermacher/Khlui-1.0-4B-GGUF)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-21](archive/2026-12-21.md)
 - [2026-12-20](archive/2026-12-20.md)
 - [2026-12-19](archive/2026-12-19.md)
 - [2026-12-18](archive/2026-12-18.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-17](archive/2026-10-17.md)
 - [2026-10-16](archive/2026-10-16.md)
 - [2026-10-15](archive/2026-10-15.md)
-- [2026-10-14](archive/2026-10-14.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
