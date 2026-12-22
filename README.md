@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-21
+## 2026-12-22
 
 ### New AI research · arXiv
 
-- **[CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)** — Morgan Fung et al. · 2026-12-18
-  <br/>Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite t…
-- **[WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)** — Kiet A. Nguyen et al. · 2026-12-18
-  <br/>Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a f…
-- **[Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)** — Georgy Noarov · 2026-12-18
-  <br/>We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient…
-- **[Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](http://arxiv.org/abs/2612.31348v1)** — Jason Z. Kim et al. · 2026-12-18
-  <br/>Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genom…
-- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)** — Rui Li et al. · 2026-12-18
-  <br/>While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open que…
-- **[One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](http://arxiv.org/abs/2612.31335v1)** — Karol Musielinski et al. · 2026-12-18
-  <br/>MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test…
-- **[FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones](http://arxiv.org/abs/2612.31333v1)** — Barbora Barancikova et al. · 2026-12-18
-  <br/>In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions…
-- **[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](http://arxiv.org/abs/2612.31328v1)** — Ethan Mendes et al. · 2026-12-18
-  <br/>Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottle…
+- **[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)** — Alexander Pondaven et al. · 2026-12-21
+  <br/>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to…
+- **[StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1)** — Bin Xiao et al. · 2026-12-21
+  <br/>Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading…
+- **[OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1)** — Jingbo Zhou et al. · 2026-12-21
+  <br/>Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations…
+- **[Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1)** — Haonan Huang · 2026-12-21
+  <br/>Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors…
+- **[Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1)** — Homaira Huda Shomee et al. · 2026-12-21
+  <br/>Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distrib…
+- **[LLM Agents Can Beat Commercial EDA Tool from Scratch](http://arxiv.org/abs/2612.35488v1)** — Ming Chen et al. · 2026-12-21
+  <br/>In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Lang…
+- **[$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](http://arxiv.org/abs/2612.35479v1)** — Shenxi Wu et al. · 2026-12-21
+  <br/>The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. C…
+- **[SyncStream: Implicit Two-View Video Streaming](http://arxiv.org/abs/2612.35477v1)** — Edward Bartrum et al. · 2026-12-21
+  <br/>We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frame…
 
 ### New model releases · Hugging Face
 
-- **[allenxinn/OrbitVLN-08B](https://huggingface.co/allenxinn/OrbitVLN-08B)**
-- **[karwin7664/BX-Gemma-4-31B-Win16G-DFlash-VTQ](https://huggingface.co/karwin7664/BX-Gemma-4-31B-Win16G-DFlash-VTQ)**
-- **[irtzaaa/happywan](https://huggingface.co/irtzaaa/happywan)**
-- **[sankity/opus-mt-en-ja-ct2-int8](https://huggingface.co/sankity/opus-mt-en-ja-ct2-int8)** — translation
-- **[8Astral8/Skynet_Halogen_Sim_test](https://huggingface.co/8Astral8/Skynet_Halogen_Sim_test)**
-- **[daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-libertarian-s2](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-libertarian-s2)**
-- **[dionaditya/minicpm5-bonsai-ternary](https://huggingface.co/dionaditya/minicpm5-bonsai-ternary)**
-- **[mradermacher/Khlui-1.0-4B-GGUF](https://huggingface.co/mradermacher/Khlui-1.0-4B-GGUF)**
+- **[akhilTransformer/PRETRAINED-LANGUAG-MODEL](https://huggingface.co/akhilTransformer/PRETRAINED-LANGUAG-MODEL)**
+- **[HilmanBey/cheathub-hq](https://huggingface.co/HilmanBey/cheathub-hq)**
+- **[mvdelibas/smolvla-tr-dokunma](https://huggingface.co/mvdelibas/smolvla-tr-dokunma)** — robotics
+- **[svpak/Muse-Glimmer-1.5-30B-STQ-Uncensored-16GB-Basalt-Recipe](https://huggingface.co/svpak/Muse-Glimmer-1.5-30B-STQ-Uncensored-16GB-Basalt-Recipe)** — image-text-to-text
+- **[nonsodev/voice-check](https://huggingface.co/nonsodev/voice-check)**
+- **[aiqlick-ab/vega-sonata-2.0-w4a16](https://huggingface.co/aiqlick-ab/vega-sonata-2.0-w4a16)**
+- **[aiqlick-ab/vega-sonata-2.2-awq](https://huggingface.co/aiqlick-ab/vega-sonata-2.2-awq)**
+- **[aiqlick-ab/vega-sonata-2.0-awq](https://huggingface.co/aiqlick-ab/vega-sonata-2.0-awq)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-22](archive/2026-12-22.md)
 - [2026-12-21](archive/2026-12-21.md)
 - [2026-12-20](archive/2026-12-20.md)
 - [2026-12-19](archive/2026-12-19.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-18](archive/2026-10-18.md)
 - [2026-10-17](archive/2026-10-17.md)
 - [2026-10-16](archive/2026-10-16.md)
-- [2026-10-15](archive/2026-10-15.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
