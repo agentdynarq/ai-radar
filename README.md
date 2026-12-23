@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-22
+## 2026-12-23
 
 ### New AI research · arXiv
 
-- **[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)** — Alexander Pondaven et al. · 2026-12-21
-  <br/>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to…
-- **[StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1)** — Bin Xiao et al. · 2026-12-21
-  <br/>Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading…
-- **[OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1)** — Jingbo Zhou et al. · 2026-12-21
-  <br/>Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations…
-- **[Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1)** — Haonan Huang · 2026-12-21
-  <br/>Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors…
-- **[Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1)** — Homaira Huda Shomee et al. · 2026-12-21
-  <br/>Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distrib…
-- **[LLM Agents Can Beat Commercial EDA Tool from Scratch](http://arxiv.org/abs/2612.35488v1)** — Ming Chen et al. · 2026-12-21
-  <br/>In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Lang…
-- **[$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](http://arxiv.org/abs/2612.35479v1)** — Shenxi Wu et al. · 2026-12-21
-  <br/>The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. C…
-- **[SyncStream: Implicit Two-View Video Streaming](http://arxiv.org/abs/2612.35477v1)** — Edward Bartrum et al. · 2026-12-21
-  <br/>We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frame…
+- **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)** — Chongjun Tu et al. · 2026-12-22
+  <br/>Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per ti…
+- **[Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](http://arxiv.org/abs/2612.37735v1)** — Adnan Faisal et al. · 2026-12-22
+  <br/>Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupat…
+- **[FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1)** — Zhiyang Chen et al. · 2026-12-22
+  <br/>LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp th…
+- **[Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1)** — Mona Schirmer et al. · 2026-12-22
+  <br/>LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alr…
+- **[DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1)** — Mehrdad Mohammadi et al. · 2026-12-22
+  <br/>Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribu…
+- **[FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](http://arxiv.org/abs/2612.37709v1)** — Marianne Arriola et al. · 2026-12-22
+  <br/>Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework t…
+- **[VoxWM: A Self-Evolving Voxel World Model](http://arxiv.org/abs/2612.37697v1)** — Xingjian Tian et al. · 2026-12-22
+  <br/>Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines ent…
+- **[Learning Conditional and Joint Transmitter Placement from City Maps](http://arxiv.org/abs/2612.37681v1)** — Çağkan Yapar · 2026-12-22
+  <br/>Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We inste…
 
 ### New model releases · Hugging Face
 
-- **[akhilTransformer/PRETRAINED-LANGUAG-MODEL](https://huggingface.co/akhilTransformer/PRETRAINED-LANGUAG-MODEL)**
-- **[HilmanBey/cheathub-hq](https://huggingface.co/HilmanBey/cheathub-hq)**
-- **[mvdelibas/smolvla-tr-dokunma](https://huggingface.co/mvdelibas/smolvla-tr-dokunma)** — robotics
-- **[svpak/Muse-Glimmer-1.5-30B-STQ-Uncensored-16GB-Basalt-Recipe](https://huggingface.co/svpak/Muse-Glimmer-1.5-30B-STQ-Uncensored-16GB-Basalt-Recipe)** — image-text-to-text
-- **[nonsodev/voice-check](https://huggingface.co/nonsodev/voice-check)**
-- **[aiqlick-ab/vega-sonata-2.0-w4a16](https://huggingface.co/aiqlick-ab/vega-sonata-2.0-w4a16)**
-- **[aiqlick-ab/vega-sonata-2.2-awq](https://huggingface.co/aiqlick-ab/vega-sonata-2.2-awq)**
-- **[aiqlick-ab/vega-sonata-2.0-awq](https://huggingface.co/aiqlick-ab/vega-sonata-2.0-awq)**
+- **[rkcth/Muse-Glimmer-1.5-30B-Radiance-Omni](https://huggingface.co/rkcth/Muse-Glimmer-1.5-30B-Radiance-Omni)**
+- **[moltherm4/eco-1](https://huggingface.co/moltherm4/eco-1)**
+- **[daydreamwarrior/Spark-X2.6-4B-Q6_K-OPT-GGUF](https://huggingface.co/daydreamwarrior/Spark-X2.6-4B-Q6_K-OPT-GGUF)**
+- **[aydinozturk/Orgu-1B-Instruct-v0.1](https://huggingface.co/aydinozturk/Orgu-1B-Instruct-v0.1)**
+- **[Le-Labs/Muse-Glimmer-1.5-30B-Uncensored-Basalt-MXFP8](https://huggingface.co/Le-Labs/Muse-Glimmer-1.5-30B-Uncensored-Basalt-MXFP8)**
+- **[ruslanmv/autoteach-rps-bot](https://huggingface.co/ruslanmv/autoteach-rps-bot)**
+- **[parsaest/LABQ](https://huggingface.co/parsaest/LABQ)**
+- **[daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_judged_mix70-economic_right-s2](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_judged_mix70-economic_right-s2)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-23](archive/2026-12-23.md)
 - [2026-12-22](archive/2026-12-22.md)
 - [2026-12-21](archive/2026-12-21.md)
 - [2026-12-20](archive/2026-12-20.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-19](archive/2026-10-19.md)
 - [2026-10-18](archive/2026-10-18.md)
 - [2026-10-17](archive/2026-10-17.md)
-- [2026-10-16](archive/2026-10-16.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
