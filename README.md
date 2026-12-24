@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-23
+## 2026-12-24
 
 ### New AI research · arXiv
 
-- **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)** — Chongjun Tu et al. · 2026-12-22
-  <br/>Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per ti…
-- **[Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](http://arxiv.org/abs/2612.37735v1)** — Adnan Faisal et al. · 2026-12-22
-  <br/>Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupat…
-- **[FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1)** — Zhiyang Chen et al. · 2026-12-22
-  <br/>LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp th…
-- **[Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1)** — Mona Schirmer et al. · 2026-12-22
-  <br/>LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alr…
-- **[DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1)** — Mehrdad Mohammadi et al. · 2026-12-22
-  <br/>Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribu…
-- **[FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](http://arxiv.org/abs/2612.37709v1)** — Marianne Arriola et al. · 2026-12-22
-  <br/>Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework t…
-- **[VoxWM: A Self-Evolving Voxel World Model](http://arxiv.org/abs/2612.37697v1)** — Xingjian Tian et al. · 2026-12-22
-  <br/>Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines ent…
-- **[Learning Conditional and Joint Transmitter Placement from City Maps](http://arxiv.org/abs/2612.37681v1)** — Çağkan Yapar · 2026-12-22
-  <br/>Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We inste…
+- **[Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)** — Weijie Lyu et al. · 2026-12-23
+  <br/>Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, b…
+- **[MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)** — Yen-Jen Wang et al. · 2026-12-23
+  <br/>We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers…
+- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)** — Yuxuan Zhang et al. · 2026-12-23
+  <br/>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to e…
+- **[Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v1)** — Jihyuk Byun et al. · 2026-12-23
+  <br/>Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables e…
+- **[New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)** — Shang Li et al. · 2026-12-23
+  <br/>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial…
+- **[Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](http://arxiv.org/abs/2612.39747v1)** — Kamrul Hasan · 2026-12-23
+  <br/>Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does…
+- **[Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](http://arxiv.org/abs/2612.39744v1)** — Lennart Röstel et al. · 2026-12-23
+  <br/>We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without…
+- **[DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](http://arxiv.org/abs/2612.39741v1)** — Hongbo Zhao et al. · 2026-12-23
+  <br/>Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for sup…
 
 ### New model releases · Hugging Face
 
-- **[rkcth/Muse-Glimmer-1.5-30B-Radiance-Omni](https://huggingface.co/rkcth/Muse-Glimmer-1.5-30B-Radiance-Omni)**
-- **[moltherm4/eco-1](https://huggingface.co/moltherm4/eco-1)**
-- **[daydreamwarrior/Spark-X2.6-4B-Q6_K-OPT-GGUF](https://huggingface.co/daydreamwarrior/Spark-X2.6-4B-Q6_K-OPT-GGUF)**
-- **[aydinozturk/Orgu-1B-Instruct-v0.1](https://huggingface.co/aydinozturk/Orgu-1B-Instruct-v0.1)**
-- **[Le-Labs/Muse-Glimmer-1.5-30B-Uncensored-Basalt-MXFP8](https://huggingface.co/Le-Labs/Muse-Glimmer-1.5-30B-Uncensored-Basalt-MXFP8)**
-- **[ruslanmv/autoteach-rps-bot](https://huggingface.co/ruslanmv/autoteach-rps-bot)**
-- **[parsaest/LABQ](https://huggingface.co/parsaest/LABQ)**
-- **[daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_judged_mix70-economic_right-s2](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_judged_mix70-economic_right-s2)**
+- **[ziyi-chen/fireredasr2-llm](https://huggingface.co/ziyi-chen/fireredasr2-llm)**
+- **[sazid63/prompt-injection-detector](https://huggingface.co/sazid63/prompt-injection-detector)**
+- **[Cisco1963/llmplasticity-zh_never_8-rand-d0.005-c0.9-r0.5-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_never_8-rand-d0.005-c0.9-r0.5-s42)**
+- **[qxyz/5e4ac32deb85fe5d](https://huggingface.co/qxyz/5e4ac32deb85fe5d)**
+- **[rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_oe_o0-lr5e-6-letter-full_SFT](https://huggingface.co/rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_oe_o0-lr5e-6-letter-full_SFT)**
+- **[gejmonki/nataly_lora](https://huggingface.co/gejmonki/nataly_lora)**
+- **[hf-index-slots/training-speedrun-vit-r43914530](https://huggingface.co/hf-index-slots/training-speedrun-vit-r43914530)**
+- **[li-Chronicle/Chronicle-Gander](https://huggingface.co/li-Chronicle/Chronicle-Gander)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-24](archive/2026-12-24.md)
 - [2026-12-23](archive/2026-12-23.md)
 - [2026-12-22](archive/2026-12-22.md)
 - [2026-12-21](archive/2026-12-21.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-20](archive/2026-10-20.md)
 - [2026-10-19](archive/2026-10-19.md)
 - [2026-10-18](archive/2026-10-18.md)
-- [2026-10-17](archive/2026-10-17.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
