@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-24
+## 2026-12-25
 
 ### New AI research · arXiv
 
-- **[Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)** — Weijie Lyu et al. · 2026-12-23
-  <br/>Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, b…
-- **[MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)** — Yen-Jen Wang et al. · 2026-12-23
-  <br/>We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers…
-- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)** — Yuxuan Zhang et al. · 2026-12-23
-  <br/>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to e…
-- **[Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v1)** — Jihyuk Byun et al. · 2026-12-23
-  <br/>Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables e…
-- **[New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)** — Shang Li et al. · 2026-12-23
-  <br/>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial…
-- **[Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](http://arxiv.org/abs/2612.39747v1)** — Kamrul Hasan · 2026-12-23
-  <br/>Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does…
-- **[Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](http://arxiv.org/abs/2612.39744v1)** — Lennart Röstel et al. · 2026-12-23
-  <br/>We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without…
-- **[DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](http://arxiv.org/abs/2612.39741v1)** — Hongbo Zhao et al. · 2026-12-23
-  <br/>Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for sup…
+- **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)** — Kiymet Akdemir et al. · 2026-12-24
+  <br/>Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to co…
+- **[WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)** — Ying Wu et al. · 2026-12-24
+  <br/>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlle…
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)** — Yuxuan Zhang et al. · 2026-12-24
+  <br/>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use cont…
+- **[Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)** — Shengqu Cai et al. · 2026-12-24
+  <br/>World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a…
+- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)** — Zhexuan Xu et al. · 2026-12-24
+  <br/>Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks with…
+- **[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1)** — Guanlin Mo et al. · 2026-12-24
+  <br/>Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large…
+- **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)** — Abdelrahman Elsayed et al. · 2026-12-24
+  <br/>Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a blo…
+- **[Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1)** — Wanqiong Deng et al. · 2026-12-24
+  <br/>Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it ch…
 
 ### New model releases · Hugging Face
 
-- **[ziyi-chen/fireredasr2-llm](https://huggingface.co/ziyi-chen/fireredasr2-llm)**
-- **[sazid63/prompt-injection-detector](https://huggingface.co/sazid63/prompt-injection-detector)**
-- **[Cisco1963/llmplasticity-zh_never_8-rand-d0.005-c0.9-r0.5-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_never_8-rand-d0.005-c0.9-r0.5-s42)**
-- **[qxyz/5e4ac32deb85fe5d](https://huggingface.co/qxyz/5e4ac32deb85fe5d)**
-- **[rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_oe_o0-lr5e-6-letter-full_SFT](https://huggingface.co/rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_oe_o0-lr5e-6-letter-full_SFT)**
-- **[gejmonki/nataly_lora](https://huggingface.co/gejmonki/nataly_lora)**
-- **[hf-index-slots/training-speedrun-vit-r43914530](https://huggingface.co/hf-index-slots/training-speedrun-vit-r43914530)**
-- **[li-Chronicle/Chronicle-Gander](https://huggingface.co/li-Chronicle/Chronicle-Gander)**
+- **[simdad/Qwen3-4b-instruct-2507-insurance-agent](https://huggingface.co/simdad/Qwen3-4b-instruct-2507-insurance-agent)**
+- **[ScAGI/scagi-esp32](https://huggingface.co/ScAGI/scagi-esp32)**
+- **[precisit/Hy4.1-flash-MLX-Mixed-4.71bpw](https://huggingface.co/precisit/Hy4.1-flash-MLX-Mixed-4.71bpw)**
+- **[Zubr-AI/Veda-Coder-GGUF](https://huggingface.co/Zubr-AI/Veda-Coder-GGUF)**
+- **[shdwchn10/mistral-5-nano-nemochonk-spellbreak-uncensored-iq8r-rtn](https://huggingface.co/shdwchn10/mistral-5-nano-nemochonk-spellbreak-uncensored-iq8r-rtn)**
+- **[suhaoyuhj/Wan2.2-I2V_General-NSFW-LoRA](https://huggingface.co/suhaoyuhj/Wan2.2-I2V_General-NSFW-LoRA)** — text-to-image
+- **[Cisco1963/llmplasticity-zh_nl_linear_8-rand-d0.5-c0.99-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_nl_linear_8-rand-d0.5-c0.99-r0.2-s42)**
+- **[Malak-gad24/t5-summarize](https://huggingface.co/Malak-gad24/t5-summarize)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-25](archive/2026-12-25.md)
 - [2026-12-24](archive/2026-12-24.md)
 - [2026-12-23](archive/2026-12-23.md)
 - [2026-12-22](archive/2026-12-22.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-21](archive/2026-10-21.md)
 - [2026-10-20](archive/2026-10-20.md)
 - [2026-10-19](archive/2026-10-19.md)
-- [2026-10-18](archive/2026-10-18.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
