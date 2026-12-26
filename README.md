@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-25
+## 2026-12-26
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[simdad/Qwen3-4b-instruct-2507-insurance-agent](https://huggingface.co/simdad/Qwen3-4b-instruct-2507-insurance-agent)**
-- **[ScAGI/scagi-esp32](https://huggingface.co/ScAGI/scagi-esp32)**
-- **[precisit/Hy4.1-flash-MLX-Mixed-4.71bpw](https://huggingface.co/precisit/Hy4.1-flash-MLX-Mixed-4.71bpw)**
-- **[Zubr-AI/Veda-Coder-GGUF](https://huggingface.co/Zubr-AI/Veda-Coder-GGUF)**
-- **[shdwchn10/mistral-5-nano-nemochonk-spellbreak-uncensored-iq8r-rtn](https://huggingface.co/shdwchn10/mistral-5-nano-nemochonk-spellbreak-uncensored-iq8r-rtn)**
-- **[suhaoyuhj/Wan2.2-I2V_General-NSFW-LoRA](https://huggingface.co/suhaoyuhj/Wan2.2-I2V_General-NSFW-LoRA)** — text-to-image
-- **[Cisco1963/llmplasticity-zh_nl_linear_8-rand-d0.5-c0.99-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_nl_linear_8-rand-d0.5-c0.99-r0.2-s42)**
-- **[Malak-gad24/t5-summarize](https://huggingface.co/Malak-gad24/t5-summarize)**
+- **[yotaTa/Anima](https://huggingface.co/yotaTa/Anima)**
+- **[HO-YEN-JUNG/rl_course_vizdoom_health_gathering_supreme_v3](https://huggingface.co/HO-YEN-JUNG/rl_course_vizdoom_health_gathering_supreme_v3)** — reinforcement-learning
+- **[SamShumChun/lerobot_grab_a_smolvla](https://huggingface.co/SamShumChun/lerobot_grab_a_smolvla)**
+- **[PhysicalTIIPM/colorsort_act_v3_102k](https://huggingface.co/PhysicalTIIPM/colorsort_act_v3_102k)**
+- **[beileng/rewrite4-flash-in-brpo-mlx-4bit](https://huggingface.co/beileng/rewrite4-flash-in-brpo-mlx-4bit)**
+- **[yian0529/gemma4-26b-v2](https://huggingface.co/yian0529/gemma4-26b-v2)**
+- **[kfdev/legalparam-Q6_K-fixed](https://huggingface.co/kfdev/legalparam-Q6_K-fixed)**
+- **[hwanchang00/Qwen3.5-9B-1226-SKT-2487-3ep](https://huggingface.co/hwanchang00/Qwen3.5-9B-1226-SKT-2487-3ep)** — text-generation · ♥ 1
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-26](archive/2026-12-26.md)
 - [2026-12-25](archive/2026-12-25.md)
 - [2026-12-24](archive/2026-12-24.md)
 - [2026-12-23](archive/2026-12-23.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-23](archive/2026-10-23.md)
 - [2026-10-21](archive/2026-10-21.md)
 - [2026-10-20](archive/2026-10-20.md)
-- [2026-10-19](archive/2026-10-19.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
