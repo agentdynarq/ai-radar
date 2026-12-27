@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-26
+## 2026-12-27
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[yotaTa/Anima](https://huggingface.co/yotaTa/Anima)**
-- **[HO-YEN-JUNG/rl_course_vizdoom_health_gathering_supreme_v3](https://huggingface.co/HO-YEN-JUNG/rl_course_vizdoom_health_gathering_supreme_v3)** — reinforcement-learning
-- **[SamShumChun/lerobot_grab_a_smolvla](https://huggingface.co/SamShumChun/lerobot_grab_a_smolvla)**
-- **[PhysicalTIIPM/colorsort_act_v3_102k](https://huggingface.co/PhysicalTIIPM/colorsort_act_v3_102k)**
-- **[beileng/rewrite4-flash-in-brpo-mlx-4bit](https://huggingface.co/beileng/rewrite4-flash-in-brpo-mlx-4bit)**
-- **[yian0529/gemma4-26b-v2](https://huggingface.co/yian0529/gemma4-26b-v2)**
-- **[kfdev/legalparam-Q6_K-fixed](https://huggingface.co/kfdev/legalparam-Q6_K-fixed)**
-- **[hwanchang00/Qwen3.5-9B-1226-SKT-2487-3ep](https://huggingface.co/hwanchang00/Qwen3.5-9B-1226-SKT-2487-3ep)** — text-generation · ♥ 1
+- **[Nattrix/Qwen3.8-27B-OBLITERATED](https://huggingface.co/Nattrix/Qwen3.8-27B-OBLITERATED)** — text-generation
+- **[I-am-pakistani/Auden-v1](https://huggingface.co/I-am-pakistani/Auden-v1)**
+- **[skovnats/sve_colony_tfw_synergy_mcp](https://huggingface.co/skovnats/sve_colony_tfw_synergy_mcp)**
+- **[jrubiosainz/microduck-tug-r312-c7e5c9b4](https://huggingface.co/jrubiosainz/microduck-tug-r312-c7e5c9b4)** — robotics
+- **[Convergent-ch/Quasar-Fling4.0](https://huggingface.co/Convergent-ch/Quasar-Fling4.0)** — text-generation
+- **[MintoBHT/basalt-2x5060ti-stq-probe](https://huggingface.co/MintoBHT/basalt-2x5060ti-stq-probe)**
+- **[Miiche/h200-rp-80-step0043](https://huggingface.co/Miiche/h200-rp-80-step0043)**
+- **[ShahinJumaali/Huseyin](https://huggingface.co/ShahinJumaali/Huseyin)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
 - [2026-12-25](archive/2026-12-25.md)
 - [2026-12-24](archive/2026-12-24.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-24](archive/2026-10-24.md)
 - [2026-10-23](archive/2026-10-23.md)
 - [2026-10-21](archive/2026-10-21.md)
-- [2026-10-20](archive/2026-10-20.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
