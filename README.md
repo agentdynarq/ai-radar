@@ -15,7 +15,7 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-27
+## 2026-12-28
 
 ### New AI research · arXiv
 
@@ -38,20 +38,21 @@ Part of [Dynarq](https://www.dynarq.com).
 
 ### New model releases · Hugging Face
 
-- **[Nattrix/Qwen3.8-27B-OBLITERATED](https://huggingface.co/Nattrix/Qwen3.8-27B-OBLITERATED)** — text-generation
-- **[I-am-pakistani/Auden-v1](https://huggingface.co/I-am-pakistani/Auden-v1)**
-- **[skovnats/sve_colony_tfw_synergy_mcp](https://huggingface.co/skovnats/sve_colony_tfw_synergy_mcp)**
-- **[jrubiosainz/microduck-tug-r312-c7e5c9b4](https://huggingface.co/jrubiosainz/microduck-tug-r312-c7e5c9b4)** — robotics
-- **[Convergent-ch/Quasar-Fling4.0](https://huggingface.co/Convergent-ch/Quasar-Fling4.0)** — text-generation
-- **[MintoBHT/basalt-2x5060ti-stq-probe](https://huggingface.co/MintoBHT/basalt-2x5060ti-stq-probe)**
-- **[Miiche/h200-rp-80-step0043](https://huggingface.co/Miiche/h200-rp-80-step0043)**
-- **[ShahinJumaali/Huseyin](https://huggingface.co/ShahinJumaali/Huseyin)**
+- **[ouroborosofficial/NemoChonk-95B-Zipf3-EXL3-32GB](https://huggingface.co/ouroborosofficial/NemoChonk-95B-Zipf3-EXL3-32GB)**
+- **[juice500/km-ipp-0.125-wavlm-large-21-k4000](https://huggingface.co/juice500/km-ipp-0.125-wavlm-large-21-k4000)**
+- **[rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_40_o2-lr5e-6-letter-full_SFT](https://huggingface.co/rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_40_o2-lr5e-6-letter-full_SFT)**
+- **[smallegg/toyblocks-groot-v1-dit-1ep](https://huggingface.co/smallegg/toyblocks-groot-v1-dit-1ep)**
+- **[weikanggu/TMF](https://huggingface.co/weikanggu/TMF)**
+- **[mirost/ecql-qwen3-4b-lora-r16](https://huggingface.co/mirost/ecql-qwen3-4b-lora-r16)** — text-generation
+- **[berilanadut/beril_karma_250k_v2_128k](https://huggingface.co/berilanadut/beril_karma_250k_v2_128k)**
+- **[berilanadut/beril_karma_250k_v2_64k](https://huggingface.co/berilanadut/beril_karma_250k_v2_64k)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-28](archive/2026-12-28.md)
 - [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
 - [2026-12-25](archive/2026-12-25.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-25](archive/2026-10-25.md)
 - [2026-10-24](archive/2026-10-24.md)
 - [2026-10-23](archive/2026-10-23.md)
-- [2026-10-21](archive/2026-10-21.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
