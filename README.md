@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-28
+## 2026-12-29
 
 ### New AI research · arXiv
 
-- **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)** — Kiymet Akdemir et al. · 2026-12-24
-  <br/>Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to co…
-- **[WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)** — Ying Wu et al. · 2026-12-24
-  <br/>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlle…
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)** — Yuxuan Zhang et al. · 2026-12-24
-  <br/>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use cont…
-- **[Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)** — Shengqu Cai et al. · 2026-12-24
-  <br/>World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a…
-- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)** — Zhexuan Xu et al. · 2026-12-24
-  <br/>Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks with…
-- **[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1)** — Guanlin Mo et al. · 2026-12-24
-  <br/>Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large…
-- **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)** — Abdelrahman Elsayed et al. · 2026-12-24
-  <br/>Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a blo…
-- **[Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1)** — Wanqiong Deng et al. · 2026-12-24
-  <br/>Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it ch…
+- **[Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)** — Merrick Lei et al. · 2026-12-28
+  <br/>Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of u…
+- **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1)** — Yu-Yang Sheng et al. · 2026-12-28
+  <br/>Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies t…
+- **[LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1)** — Woomin Song et al. · 2026-12-28
+  <br/>Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical a…
+- **[Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](http://arxiv.org/abs/2612.45380v1)** — Kinga Tshering et al. · 2026-12-28
+  <br/>Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accep…
+- **[RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](http://arxiv.org/abs/2612.45376v1)** — Ely Sheikh · 2026-12-28
+  <br/>Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a s…
+- **[Trading Off Autonomy and Learning with Adaptive LLM Cascades](http://arxiv.org/abs/2612.45373v1)** — Yilun Hua et al. · 2026-12-28
+  <br/>We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher mo…
+- **[Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space](http://arxiv.org/abs/2612.45361v1)** — Winfried Ripken et al. · 2026-12-28
+  <br/>Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integra…
+- **[A predictive framework for non-stationary change-point detection](http://arxiv.org/abs/2612.45359v1)** — Alex Huang et al. · 2026-12-28
+  <br/>We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited est…
 
 ### New model releases · Hugging Face
 
-- **[ouroborosofficial/NemoChonk-95B-Zipf3-EXL3-32GB](https://huggingface.co/ouroborosofficial/NemoChonk-95B-Zipf3-EXL3-32GB)**
-- **[juice500/km-ipp-0.125-wavlm-large-21-k4000](https://huggingface.co/juice500/km-ipp-0.125-wavlm-large-21-k4000)**
-- **[rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_40_o2-lr5e-6-letter-full_SFT](https://huggingface.co/rsoohyun213/Qwen2.5-VL-3B-Instruct-v7_tx_F12s_40_o2-lr5e-6-letter-full_SFT)**
-- **[smallegg/toyblocks-groot-v1-dit-1ep](https://huggingface.co/smallegg/toyblocks-groot-v1-dit-1ep)**
-- **[weikanggu/TMF](https://huggingface.co/weikanggu/TMF)**
-- **[mirost/ecql-qwen3-4b-lora-r16](https://huggingface.co/mirost/ecql-qwen3-4b-lora-r16)** — text-generation
-- **[berilanadut/beril_karma_250k_v2_128k](https://huggingface.co/berilanadut/beril_karma_250k_v2_128k)**
-- **[berilanadut/beril_karma_250k_v2_64k](https://huggingface.co/berilanadut/beril_karma_250k_v2_64k)**
+- **[extbc-com/ATME](https://huggingface.co/extbc-com/ATME)**
+- **[mmalicki/mc-online-ten-minute-e2e](https://huggingface.co/mmalicki/mc-online-ten-minute-e2e)** — text-to-speech
+- **[Beling86/Muse-Glimmer-1.5-30B-W8A8-INT8-H512-ALL](https://huggingface.co/Beling86/Muse-Glimmer-1.5-30B-W8A8-INT8-H512-ALL)**
+- **[ggufvault/Qwen3-VL-Embedding-2B-i1-GGUF](https://huggingface.co/ggufvault/Qwen3-VL-Embedding-2B-i1-GGUF)** — image-text-to-text
+- **[javin1106/mindmirror-emotion](https://huggingface.co/javin1106/mindmirror-emotion)** — text-classification
+- **[ShaoqiDong/molmoact2-realrobot-piper-drawer-full-base-step010000](https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-drawer-full-base-step010000)**
+- **[tuvgibji/CartPole-v1](https://huggingface.co/tuvgibji/CartPole-v1)** — reinforcement-learning
+- **[c4tdr0ut/Llama-3.3-8B-Instruct-heretic](https://huggingface.co/c4tdr0ut/Llama-3.3-8B-Instruct-heretic)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-29](archive/2026-12-29.md)
 - [2026-12-28](archive/2026-12-28.md)
 - [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-26](archive/2026-10-26.md)
 - [2026-10-25](archive/2026-10-25.md)
 - [2026-10-24](archive/2026-10-24.md)
-- [2026-10-23](archive/2026-10-23.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
