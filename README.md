@@ -15,43 +15,44 @@ Part of [Dynarq](https://www.dynarq.com).
 ## Latest digest
 
 <!-- LATEST:START -->
-## 2026-12-30
+## 2026-12-31
 
 ### New AI research · arXiv
 
-- **[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)** — Yuxuan Wu et al. · 2026-12-29
-  <br/>Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us pred…
-- **[Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1)** — Mohamad Amin Mohamadi et al. · 2026-12-29
-  <br/>In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not…
-- **[Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1)** — Khoi Tran et al. · 2026-12-29
-  <br/>For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of…
-- **[Selection Regret: Validating Automatic Evaluators for Robot Policies](http://arxiv.org/abs/2612.47170v1)** — Dongda Li et al. · 2026-12-29
-  <br/>Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the…
-- **[Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](http://arxiv.org/abs/2612.47169v1)** — Egor Surkov et al. · 2026-12-29
-  <br/>Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrai…
-- **[Poisson Limits of Bernoulli Bandits](http://arxiv.org/abs/2612.47167v1)** — Wenjia Ba et al. · 2026-12-29
-  <br/>We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabi…
-- **[WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](http://arxiv.org/abs/2612.47164v1)** — Suhwan Choi et al. · 2026-12-29
-  <br/>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 As…
-- **[Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](http://arxiv.org/abs/2612.47157v1)** — Deepti Gupta et al. · 2026-12-29
-  <br/>Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal le…
+- **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)** — Xuchuan Chen et al. · 2026-12-30
+  <br/>Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory…
+- **[In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)** — Mu Nan et al. · 2026-12-30
+  <br/>Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretr…
+- **[Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)** — Chao Zhang et al. · 2026-12-30
+  <br/>AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves.…
+- **[Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1)** — Azeez Abdikarim et al. · 2026-12-30
+  <br/>We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and sto…
+- **[Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1)** — Akshay Balsubramani · 2026-12-30
+  <br/>Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called pr…
+- **[Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1)** — Zhanxiang Hua et al. · 2026-12-30
+  <br/>A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers,…
+- **[Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](http://arxiv.org/abs/2612.49141v1)** — Jhojan Asdrubal Orozco Mompotes et al. · 2026-12-30
+  <br/>Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volum…
+- **[FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](http://arxiv.org/abs/2612.49125v1)** — Renwei Deng et al. · 2026-12-30
+  <br/>Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{1…
 
 ### New model releases · Hugging Face
 
-- **[changedusername12312312/tb1230-idleq-292b](https://huggingface.co/changedusername12312312/tb1230-idleq-292b)**
-- **[Satyam-Singh/UniVerse-Svara-1](https://huggingface.co/Satyam-Singh/UniVerse-Svara-1)** — automatic-speech-recognition
-- **[chewyw/MyAwesomeModel-TestRepo](https://huggingface.co/chewyw/MyAwesomeModel-TestRepo)** — feature-extraction
-- **[Delta-OPD/Delta-OPD-polaris-4b-to-qwen3-4b-adaptive-kl](https://huggingface.co/Delta-OPD/Delta-OPD-polaris-4b-to-qwen3-4b-adaptive-kl)**
-- **[Delta-OPD/Delta-OPD-rlinf-7b-to-qwen3-4b-adaptive-kl](https://huggingface.co/Delta-OPD/Delta-OPD-rlinf-7b-to-qwen3-4b-adaptive-kl)**
-- **[Delta-OPD/Delta-OPD-polaris-7b-to-qwen3-4b-adaptive-kl](https://huggingface.co/Delta-OPD/Delta-OPD-polaris-7b-to-qwen3-4b-adaptive-kl)**
-- **[love-harry/LLMTaste-Qwen3.5-2B](https://huggingface.co/love-harry/LLMTaste-Qwen3.5-2B)** — image-text-to-text
-- **[Delta-OPD/Delta-OPD-polaris-7b-plus-polaris-4b-to-qwen3-1.7b-adaptive-kl](https://huggingface.co/Delta-OPD/Delta-OPD-polaris-7b-plus-polaris-4b-to-qwen3-1.7b-adaptive-kl)** — text-generation
+- **[mradermacher/VideoChat-Live-4B-GGUF](https://huggingface.co/mradermacher/VideoChat-Live-4B-GGUF)**
+- **[pratik-kr-verma/fine-tuned-Qwen4B-bpcc](https://huggingface.co/pratik-kr-verma/fine-tuned-Qwen4B-bpcc)** — text-generation
+- **[waymark-ai/waymark-pii-healthcare-electra-small](https://huggingface.co/waymark-ai/waymark-pii-healthcare-electra-small)** — token-classification
+- **[Completenxx8/TAMARA-Gector](https://huggingface.co/Completenxx8/TAMARA-Gector)**
+- **[qxyz/11f57e4de45f0547](https://huggingface.co/qxyz/11f57e4de45f0547)** — text-generation
+- **[mradermacher/jairo-ai-1.5-flash-GGUF](https://huggingface.co/mradermacher/jairo-ai-1.5-flash-GGUF)**
+- **[Jazhyc/Gleipnir-2-35B-FP8](https://huggingface.co/Jazhyc/Gleipnir-2-35B-FP8)** — text-generation
+- **[korat-org/Korat-Wan-2.1](https://huggingface.co/korat-org/Korat-Wan-2.1)**
 
 <!-- LATEST:END -->
 
 ## Archive
 
 <!-- ARCHIVE:START -->
+- [2026-12-31](archive/2026-12-31.md)
 - [2026-12-30](archive/2026-12-30.md)
 - [2026-12-29](archive/2026-12-29.md)
 - [2026-12-28](archive/2026-12-28.md)
@@ -111,7 +112,6 @@ Part of [Dynarq](https://www.dynarq.com).
 - [2026-10-28](archive/2026-10-28.md)
 - [2026-10-27](archive/2026-10-27.md)
 - [2026-10-26](archive/2026-10-26.md)
-- [2026-10-25](archive/2026-10-25.md)
 <!-- ARCHIVE:END -->
 
 ## How it works
